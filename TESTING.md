@@ -26,6 +26,8 @@ python tests/gallery.py
 - [回歸摘要](m02/regression.json)。最後 WebKit 18 件生成 1.934～11.915 秒，載入 0.326～1.579 秒。Chromium 長劍自轉 3.66 秒記錄 23 次場景幀更新，未測實際顯示器呈現率。7,405,568 texels 是 Babylon 快取計數，不含所有 GPU 緩衝。測試曾因重複進入傳輸而選檔後逾時，改在原表單確認檔名後還原。43,475,245 bytes 備份合併後 6 筆變為 12 筆，核對包內原始 GLB。部分多角度預覽緊貼畫面邊界，檢視全貌可縮小或查看 Godot 圖。
 - 軟體渲染和 JS heap 不代表 iPhone 的 RAM、VRAM 或幀率。尚需真機驗收長時間溫度、Safari 背景回復、下載到「檔案」及極端比例穿插。Unity 未測。通過格式檢查無法證明所有視角、UV 接縫或動畫無瑕。
 
+正式程式 [4a25fdd](https://github.com/Lucypigr/Assest-maker-boss/commit/4a25fdd01c4e7748d0a587d0aceac9fef50aa653)，gh-pages bf5b60d，[Pages 51156924132](https://github.com/Lucypigr/Assest-maker-boss/actions/runs/51156924132) 成功。[正式站](https://lucypigr.github.io/Assest-maker-boss/) 79 個檔案逐位元組吻合。WebKit 在正式站生成長劍、拱門、寶箱與守衛，四件 GLB 均與本地 WebKit 下載一致。見 m02/live。後續提交只回填驗收資料。
+
 # M01｜0.1.0 驗收，2026-12-23（台灣）
 
 Linux 軟體渲染，Playwright 1.56.1 WebKit、系統 Chromium，Godot 4.7.2 headless。以 main b267dbcf 中的 evidence/ 為唯讀基準。npm ci 後準備 Playwright WebKit、/usr/bin/chromium、Pillow、NumPy 和 Godot。以下各組皆以結束碼 0 完成。建置會提示兩個傳統 Babylon script 由靜態目錄提供，已檢查實際載入。

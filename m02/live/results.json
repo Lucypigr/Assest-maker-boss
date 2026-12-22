@@ -1,0 +1,78 @@
+[
+  {
+    "name": "sword",
+    "ms": 4194,
+    "loadMs": 1130,
+    "triangles": 3804,
+    "dimensions": [
+      0.3859,
+      1.325,
+      0.1282
+    ],
+    "materials": 7,
+    "textures": 7,
+    "size": 3009604,
+    "errors": 0,
+    "warnings": 0,
+    "bones": 0,
+    "clips": []
+  },
+  {
+    "name": "arch",
+    "ms": 3461,
+    "loadMs": 853,
+    "triangles": 13640,
+    "dimensions": [
+      2.81,
+      3.312,
+      1.0949
+    ],
+    "materials": 4,
+    "textures": 7,
+    "size": 4090948,
+    "errors": 0,
+    "warnings": 0,
+    "bones": 0,
+    "clips": []
+  },
+  {
+    "name": "coffer",
+    "ms": 6398,
+    "loadMs": 669,
+    "triangles": 14728,
+    "dimensions": [
+      1.2098,
+      0.76,
+      0.8833
+    ],
+    "materials": 6,
+    "textures": 7,
+    "size": 3972960,
+    "errors": 0,
+    "warnings": 0,
+    "bones": 0,
+    "clips": []
+  },
+  {
+    "name": "sentinel",
+    "ms": 4242,
+    "loadMs": 1172,
+    "triangles": 28588,
+    "dimensions": [
+      1.1096,
+      2.0425,
+      1.0915
+    ],
+    "materials": 8,
+    "textures": 7,
+    "size": 6649272,
+    "errors": 0,
+    "warnings": 0,
+    "bones": 17,
+    "clips": [
+      "Attack",
+      "Idle",
+      "Walk"
+    ]
+  }
+]

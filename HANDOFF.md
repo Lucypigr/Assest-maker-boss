@@ -4,6 +4,8 @@
 
 保留 M00 原始套件、evidence、m01、舊配方及無損匯出。正式示例取 m02/models，public/forge 為未組裝套件。軟體渲染無法判定 iPhone 真機溫度、GPU 記憶體與下載行為。建議實機用高精細 2048 生成守衛，切換動作、存到「檔案」、重開後從傳輸匯入。在下一次美術審查確認接縫、武器與關節極端姿態、會堂窗格密度及獨特表面紋理。Q5 仍為目標。未指定 Notion 專案頁，未更改共用攻略。M03 須另行授權。
 
+正式程式 [4a25fdd](https://github.com/Lucypigr/Assest-maker-boss/commit/4a25fdd01c4e7748d0a587d0aceac9fef50aa653)，gh-pages bf5b60d，[Pages 51156924132](https://github.com/Lucypigr/Assest-maker-boss/actions/runs/51156924132) 成功。[正式站](https://lucypigr.github.io/Assest-maker-boss/) 79 個檔案逐位元組吻合。WebKit 在正式站生成長劍、拱門、寶箱與守衛，四件 GLB 均與本地 WebKit 下載一致。見 m02/live。後續提交只回填驗收資料。
+
 # M01 交接｜2026-12-23
 
 以 main b267dbcf 和已發布 228c24e 為基準，0.1.0 工作站沿用 M00 的 8 類生成器、Blender 4.3.2 母版、Babylon.js 8.56.2、TS 5.9.3、Vite 7.3.8。由製作選專案生成，素材開啟與版本對照，任務重試，傳輸備份。見 TESTING.md 及 m01/。保留 evidence/ 和 localStorage。無新增費用，維持 gh-pages 靜態部署。

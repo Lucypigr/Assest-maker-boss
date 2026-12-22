@@ -4,6 +4,8 @@
 
 以 974514d 為基準。新增製作中心的模型類別、六家族十八原型、兩級幾何、三種風格、程序 PBR 與外部 glTF ZIP。保留既有 IndexedDB 與舊版生成器。修正倒角切線、雙指縮放與灰模過曝。Blender 4.3.2 讀回四對模型，Godot 4.7.2 實際渲染 18 件，Chromium 94 個生成案例、WebKit 手機工作站、舊版 18 包 63 個正式檔回歸見 [驗收](../TESTING.md)。iPhone 真機、極端參數及 Q5 最終美術驗收仍待確認。
 
+正式程式 [4a25fdd](https://github.com/Lucypigr/Assest-maker-boss/commit/4a25fdd01c4e7748d0a587d0aceac9fef50aa653)，gh-pages bf5b60d，[Pages 51156924132](https://github.com/Lucypigr/Assest-maker-boss/actions/runs/51156924132) 成功。[正式站](https://lucypigr.github.io/Assest-maker-boss/) 79 個檔案逐位元組吻合。WebKit 在正式站生成長劍、拱門、寶箱與守衛，四件 GLB 均與本地 WebKit 下載一致。見 m02/live。後續提交只回填驗收資料。
+
 ## 2026-12-23　0.1.0／M01
 
 從 b267dbcf 接續。工作站加入 IndexedDB、專案共用、任務中斷與重試、檢視器及本地檔案交換。保留 M00 全部母版。18 包 63 個正式檔一致，WebKit 39 件壓測與乾淨環境備份還原通過，詳見 [驗收](../TESTING.md)。實機 Safari 儲存和下載仍待確認。
