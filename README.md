@@ -1,5 +1,7 @@
 # AssetForge Studio｜素材生成大全
 
+[開啟手機測試工作台](https://lucypigr.github.io/Assest-maker-boss/) · [線上版本](https://lucypigr.github.io/Assest-maker-boss/version.txt)
+
 **M00 · 暮誓聖堂 · 0.0.1**　以原創低多邊形硬甲、金屬長劍與地牢檢查手機端可行性。遊戲素材實驗工作台，無登入與付費推論。
 
 選取上方類型會立即產生樣本。調整樣式、Seed 或滑桿後，按「重新生成」。選「素材包 ZIP」取得全部檔案與 asset.json。手機可在 Safari 的下載項目中儲存。3D 拖曳旋轉、雙指縮放。烘焙時間較長時可按取消。地牢使用畫面方向鍵，從青色起點前往金色門。
