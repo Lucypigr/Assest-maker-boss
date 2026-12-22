@@ -1,0 +1,116 @@
+{
+  "asset_id": "R08-187-1-96-39",
+  "resolutions": {
+    "icons128.png": [
+      384,
+      256
+    ],
+    "sword128.png": [
+      128,
+      128
+    ],
+    "armor128.png": [
+      128,
+      128
+    ],
+    "potion128.png": [
+      128,
+      128
+    ],
+    "flame128.png": [
+      128,
+      128
+    ],
+    "frost128.png": [
+      128,
+      128
+    ],
+    "storm128.png": [
+      128,
+      128
+    ],
+    "icons256.png": [
+      768,
+      512
+    ],
+    "sword256.png": [
+      256,
+      256
+    ],
+    "armor256.png": [
+      256,
+      256
+    ],
+    "potion256.png": [
+      256,
+      256
+    ],
+    "flame256.png": [
+      256,
+      256
+    ],
+    "frost256.png": [
+      256,
+      256
+    ],
+    "storm256.png": [
+      256,
+      256
+    ],
+    "preview.png": [
+      768,
+      512
+    ]
+  },
+  "type": "圖示",
+  "source": "A · 本機程序生成",
+  "license": "原創素材，詳見 https://lucypigr.github.io/Assest-maker-boss/credits.txt",
+  "tools": "AssetForge 0.1.0 / Babylon.js 8.56.2",
+  "params": {
+    "kind": 8,
+    "seed": 187,
+    "value": 96,
+    "variant": 1,
+    "tone": 39
+  },
+  "seed": 187,
+  "ms": 703,
+  "preview": "preview.png",
+  "status": "待逐件驗收",
+  "pending": [
+    "目標遊戲匯入",
+    "iPhone 實機"
+  ],
+  "columns": 3,
+  "order": [
+    "sword",
+    "armor",
+    "potion",
+    "flame",
+    "frost",
+    "storm"
+  ],
+  "cell": [
+    128,
+    256
+  ],
+  "bytes": {
+    "icons128.png": 86699,
+    "sword128.png": 16438,
+    "armor128.png": 17553,
+    "potion128.png": 15181,
+    "flame128.png": 10916,
+    "frost128.png": 15121,
+    "storm128.png": 15811,
+    "icons256.png": 214794,
+    "sword256.png": 45362,
+    "armor256.png": 44531,
+    "potion256.png": 41039,
+    "flame256.png": 24479,
+    "frost256.png": 39565,
+    "storm256.png": 34671,
+    "preview.png": 214794
+  },
+  "record": "c730133f-4e70-40f5-8582-b6f8676e4ae6",
+  "version": 1
+}

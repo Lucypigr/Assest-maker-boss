@@ -1,0 +1,59 @@
+{
+  "asset_id": "R03-187-1-100-39",
+  "resolutions": {
+    "front.png": [
+      775,
+      565
+    ],
+    "side.png": [
+      775,
+      565
+    ],
+    "back.png": [
+      775,
+      565
+    ],
+    "preview.png": [
+      775,
+      565
+    ]
+  },
+  "type": "角色",
+  "source": "C+A · 原創 Blender 母版及瀏覽器衍生",
+  "license": "原創素材，詳見 https://lucypigr.github.io/Assest-maker-boss/credits.txt",
+  "tools": "AssetForge 0.1.0 / Babylon.js 8.56.2 / Blender 4.3.2",
+  "params": {
+    "kind": 3,
+    "seed": 187,
+    "value": 100,
+    "variant": 1,
+    "tone": 39
+  },
+  "seed": 187,
+  "ms": 2367,
+  "preview": "preview.png",
+  "status": "待逐件驗收",
+  "pending": [
+    "目標遊戲匯入",
+    "iPhone 實機"
+  ],
+  "template": "sentinel",
+  "bones": 17,
+  "clips": [
+    "Attack",
+    "Idle",
+    "Walk"
+  ],
+  "materials": 7,
+  "triangles": 19280,
+  "skeleton": true,
+  "bytes": {
+    "sentinel.glb": 2158412,
+    "front.png": 44116,
+    "side.png": 35728,
+    "back.png": 48599,
+    "preview.png": 43109
+  },
+  "record": "8c470576-083b-435b-921a-c06f4bb257cc",
+  "version": 1
+}

@@ -1,3 +1,31 @@
+# M01｜0.1.0 驗收，2026-12-23（台灣）
+
+Linux 軟體渲染，Playwright 1.56.1 WebKit、系統 Chromium，Godot 4.7.2 headless。以 main b267dbcf 中的 evidence/ 為唯讀基準。npm ci 後準備 Playwright WebKit、/usr/bin/chromium、Pillow、NumPy 和 Godot。以下各組皆以結束碼 0 完成。建置會提示兩個傳統 Babylon script 由靜態目錄提供，已檢查實際載入。
+
+```sh
+npm run build
+WDESK=1 CASES=12345678 npm test
+PATHS=1 RESULT_DIR=m01/paths npm test
+WK=1 npm test
+node tests/studio.mjs
+CHROME=1 SECURITY=1 node tests/studio.mjs
+python tests/quality.py
+RESULT_DIR=m01/generated node tests/validate.mjs
+RESULT_DIR=m01/generated python tests/pixels.py
+godot --headless --path tests --script import.gd -- "$PWD"/.work/import/*.glb
+```
+
+|證據|結果|
+|---|---|
+|[成品雜湊](m01/quality.json) · [三視圖](m01/cameras.jpg)|1024×760 固定 seed 187，18 包，63 個正式 GLB / PNG 逐位元組相同，核對參數和適用的骨架、材質、地圖、影格等欄位。三視圖每組上 M00 下 M01，目視輪廓與相機一致，檢視圖尺寸可不同，未算入雜湊。未沿用舊自評為新素材評分。|
+|[GLB](m01/generated/validation.json) · [Godot](m01/godot.txt) · [PNG](m01/pixels.txt)|6 模型 0 錯誤 0 警告。兩套角色待機、攻擊、行走各推進 0.3 秒。64、128、192px 圖集重複生成一致並測試速度，三組 512px 貼圖、透明圖示和三種技能通過原測試。|
+|[Chromium M00](m01/paths/paths.json) · [錄影](m01/paths)|21 項，包含種子、參數、地圖碰撞與可達、VFX、取消、模擬 503 和重試。|
+|[WebKit 工作站](m01/workflows/results.json) · [觸控](m01/mobile)|8 組工作流程，含舊設定、CRUD、跨專案引用、版本、下載、8 種舊包。完整備份在獨立乾淨 context 還原 13 筆，120 個非 manifest / asset.json 檔案名稱和 SHA-256 集合相符。另測 390×844 和 844×390 八類生成與操作，全頁長截圖中的固定導覽位於首屏底部。|
+|[Chromium 防護與任務](m01/chromium/results.json)|17 組，含 CRC、重複、路徑、腳本、容量、glTF、圖集、規格、重整後中斷與重新執行。模擬 visibilitychange 和 IndexedDB QuotaExceededError，檢查資料筆數與重試。無實體容量耗盡測試。|
+|[量測](m01/measurements.json)|39 件混合清單，搜尋、分頁及批次操作合計 6560 ms，下載 43,573,763 bytes。六類預覽 282–1435 ms。觸控生成 537–26723 ms，最慢為動畫烘焙。Chromium JS heap 抽樣約 30–67 MiB，不含 GPU、整機和峰值。各輪有並行工作，僅供定位瓶頸。|
+
+初測修復暫時 WebKit Blob 寫入停滯、手機按鈕被導覽遮住和 VFX 輸出微差，改用位元組保存並恢復原繪製順序。乾淨還原使用全新瀏覽器環境。未驗證實機 Safari 持久化、鎖屏、低空間與「檔案」下載。尚需 iPhone 建專案、生成、重開、下載專案與完整備份，再用檔案選擇器還原。
+
 # M00｜驗收與重建
 
 ## 重建

@@ -6,10 +6,13 @@ import assert from "node:assert/strict";
 import path from "node:path";
 const server = createServer((req, res) => {
   const f = path.resolve(
-    "dist",
+    process.env.DIST || "dist",
     "." + (req.url === "/" ? "/index.html" : req.url),
   );
-  if (!f.startsWith(path.resolve("dist") + "/") || !fs.existsSync(f)) {
+  if (
+    !f.startsWith(path.resolve(process.env.DIST || "dist") + "/") ||
+    !fs.existsSync(f)
+  ) {
     res.writeHead(404);
     res.end();
     return;
@@ -26,7 +29,7 @@ const server = createServer((req, res) => {
   fs.createReadStream(f).pipe(res);
 }).listen(0, "127.0.0.1");
 const wk = !!process.env.WK,
-  folder = process.env.RESULT_DIR || (wk ? ".work/webkit" : "evidence");
+  folder = process.env.RESULT_DIR || (wk ? "m01/mobile" : "m01/generated");
 fs.mkdirSync(folder, { recursive: true });
 const b =
   wk || process.env.WDESK
@@ -54,12 +57,15 @@ try {
         document.querySelector("#busy").hidden &&
         document.querySelector("#status").textContent.length > 0,
     );
-    assert.match(await page.locator("#status").textContent(), /已生成/);
+    assert.match(await page.locator("#status").textContent(), /已生成|已開啟/);
     return JSON.parse(await page.locator("pre").textContent());
   }
   async function capture(name) {
     await page.waitForTimeout(130);
-    await page.screenshot({ path: folder + "/" + name + ".png", fullPage: wk });
+    await page.screenshot({
+      path: folder + "/" + name + ".png",
+      fullPage: wk && !process.env.VIEWPORT_ONLY,
+    });
   }
   async function save(k, name) {
     const j = await wait();
@@ -124,7 +130,7 @@ try {
         return result;
       });
       fs.writeFileSync(
-        "evidence/" + name + ".webm",
+        folder + "/" + name + ".webm",
         Buffer.from(media, "base64"),
       );
     };
@@ -225,7 +231,7 @@ try {
       }
     }
     if (process.env.RIG) {
-      fs.writeFileSync("evidence/rig-paths.json", JSON.stringify(logs));
+      fs.writeFileSync(folder + "/rig-paths.json", JSON.stringify(logs));
       process.exitCode = 0;
     } else {
       await page.fill("#seed", "573");
@@ -258,7 +264,7 @@ try {
       await page.click("#generate");
       await wait();
       pass("retry");
-      fs.writeFileSync("evidence/paths.json", JSON.stringify(logs, null, 2));
+      fs.writeFileSync(folder + "/paths.json", JSON.stringify(logs, null, 2));
     }
   } else {
     await wait();
@@ -269,11 +275,14 @@ try {
           .locator("nav button")
           .first()
           .evaluate((b) => b.classList.contains("on")))
-      )
+      ) {
+        if (wk && !(await page.locator("nav").isVisible()))
+          await page.locator("#choose").tap();
         await page
           .locator("nav button")
           .nth(k - 1)
           .tap();
+      }
       await save(k, "R0" + k);
       if (k === 4 && process.env.WDESK) {
         const bytes = async () => {
@@ -281,7 +290,7 @@ try {
           await page.locator("#downloads a").first().click();
           return unzipSync(fs.readFileSync(await (await d).path()));
         };
-        const prior = unzipSync(fs.readFileSync("evidence/R04.zip"));
+        const prior = unzipSync(fs.readFileSync(folder + "/R04.zip"));
         await page.click("#generate");
         await wait();
         const next = await bytes();
@@ -346,7 +355,7 @@ try {
       for (let i of k === 6 || k === 7
         ? [1, 2]
         : [k === 2 || k === 3 || k === 4 ? 0 : 1]) {
-        await page.selectOption("select", { index: i });
+        await page.selectOption("#variant", { index: i });
         await page.click("#generate");
         await save(k, "R0" + k + "v" + i);
         if (k === 6) {

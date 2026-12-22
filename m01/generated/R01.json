@@ -1,0 +1,55 @@
+{
+  "asset_id": "R01-187-0-100-39",
+  "resolutions": {
+    "front.png": [
+      825,
+      602
+    ],
+    "side.png": [
+      825,
+      602
+    ],
+    "back.png": [
+      825,
+      602
+    ],
+    "preview.png": [
+      825,
+      602
+    ]
+  },
+  "type": "長劍",
+  "source": "C+A · 原創 Blender 母版及瀏覽器衍生",
+  "license": "原創素材，詳見 https://lucypigr.github.io/Assest-maker-boss/credits.txt",
+  "tools": "AssetForge 0.1.0 / Babylon.js 8.56.2 / Blender 4.3.2",
+  "params": {
+    "kind": 1,
+    "seed": 187,
+    "value": 100,
+    "variant": 0,
+    "tone": 39
+  },
+  "seed": 187,
+  "ms": 2020,
+  "preview": "preview.png",
+  "status": "待逐件驗收",
+  "pending": [
+    "目標遊戲匯入",
+    "iPhone 實機"
+  ],
+  "template": "vow",
+  "bones": 0,
+  "clips": [],
+  "materials": 6,
+  "triangles": 7272,
+  "skeleton": false,
+  "bytes": {
+    "vow.glb": 508344,
+    "front.png": 15826,
+    "side.png": 8217,
+    "back.png": 16696,
+    "preview.png": 15799
+  },
+  "record": "213d0b34-9101-435e-9490-d671b608d410",
+  "version": 1
+}

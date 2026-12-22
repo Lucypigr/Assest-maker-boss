@@ -9,3 +9,7 @@
 - C + A　src/glb.ts 與 stage.ts → 修改上述模型的造型、表面及動畫資料並烘焙方向圖格。R01–04。
 - A　src/art.ts → 以程序規則繪製 R05–08 圖集、地圖、PBR 通道、技能與圖示。
 - 網頁執行期使用 Babylon.js、Babylon.js loaders 8.56.2（Babylon.js Contributors，Apache-2.0，https://github.com/BabylonJS/Babylon.js ）與 fflate 0.8.4（Arjun Barrett，MIT，https://github.com/101arrowz/fflate ）。隨附授權見 THIRD_PARTY.txt。建置相依版本和 SPDX 見 package-lock.json。Vite、Playwright、TypeScript、Prettier 供建置、測試與格式化。
+
+## 0.1.0 工作站
+
+src/icons.ts 是本專案繪製的導覽 SVG。沿用上述原創母版與授權，沒有新增外部美術、模型權重或執行期依賴。ZIP 解壓沿用 fflate 0.8.4。使用者匯入檔案的權利仍歸原權利人，封包中的授權聲明須另行核實。

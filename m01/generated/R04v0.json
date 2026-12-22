@@ -1,0 +1,90 @@
+{
+  "asset_id": "R04-187-0-101-39",
+  "resolutions": {
+    "sprite64.png": [
+      512,
+      768
+    ],
+    "sprite128.png": [
+      1024,
+      1536
+    ],
+    "sprite192.png": [
+      1536,
+      2304
+    ],
+    "preview.png": [
+      64,
+      64
+    ]
+  },
+  "type": "像素動畫",
+  "source": "C+A · 原創 Blender 母版及瀏覽器衍生",
+  "license": "原創素材，詳見 https://lucypigr.github.io/Assest-maker-boss/credits.txt",
+  "tools": "AssetForge 0.1.0 / Babylon.js 8.56.2 / Blender 4.3.2",
+  "params": {
+    "kind": 4,
+    "seed": 187,
+    "value": 101,
+    "variant": 0,
+    "tone": 39
+  },
+  "seed": 187,
+  "ms": 26874,
+  "preview": "preview.png",
+  "status": "待逐件驗收",
+  "pending": [
+    "目標遊戲匯入",
+    "iPhone 實機"
+  ],
+  "template": "sentinel",
+  "bones": 17,
+  "clips": [
+    "Attack",
+    "Idle",
+    "Walk"
+  ],
+  "materials": 7,
+  "triangles": 18812,
+  "skeleton": true,
+  "frameSizes": [
+    64,
+    128,
+    192
+  ],
+  "columns": 8,
+  "row": "action * 4 + direction",
+  "directions": [
+    "front",
+    "left",
+    "back",
+    "right"
+  ],
+  "isoOffsetDegrees": 45,
+  "actions": [
+    "Idle",
+    "Walk",
+    "Attack"
+  ],
+  "frameMs": [
+    247.52475247524754,
+    123.76237623762377,
+    123.76237623762377
+  ],
+  "pivot": [
+    0.5,
+    0.817
+  ],
+  "isoPivot": [
+    0.5,
+    0.759
+  ],
+  "bytes": {
+    "sprite64.png": 64530,
+    "sprite128.png": 423769,
+    "sprite192.png": 852789,
+    "preview.png": 1242
+  },
+  "record": "7ac68275-edf8-4454-81b9-8b07b9261463",
+  "version": 1
+}

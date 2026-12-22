@@ -1,3 +1,12 @@
+# M01｜資料與執行模型
+
+- main.ts 沿用八種 AssetProvider。每個頁面一次跑一件，IndexedDB 先存任務與參數，再排 FIFO。Web Locks 用來識別存活分頁。背景停止啟動下一件，返回再排程。離頁後未完成工作可用相同參數重開，不能續算已失去的 GPU 狀態。依賴 DOM、WebGL 的烘焙與 Canvas 工作分段讓出主執行緒。
+- store.ts 的 assetforge.studio 分 items、files、projects、jobs、prefs。舊 localStorage 保留。紀錄 UUID 和規格 ID 分離。用 ArrayBuffer 和 MIME 保存輸出，避免 WebKit 暫時環境 Blob 交易停滯。取用時重建 Blob，正式檔與紀錄同一交易寫入。專案以 ID 多重引用。專案偏好供製作參照，不覆寫生成規格。
+- library.ts 每頁 12 筆，縮圖與摘要獨立於原檔，開啟或下載才讀正式檔。暫無另建 OPFS 檔案層的需求，單一資料庫可保留跨表交易。大型清單仍需讀取摘要。stage.ts 管理預覽鏡頭、照明、輔助線與釋放，正式檔不受預覽切換影響。
+- archive.ts 和 exchange.ts 在本機檢查檔名、大小、CRC 和格式。輸出 ZIP32 分段寫入未壓縮內容，匯入支援 store 和 deflate，最多 4096 項。保留 M00 單件 asset.json 與原檔。多件含 manifest.json、紀錄目錄與各自的 asset.json，完整備份另含偏好和任務。合併還原重建關聯 ID，避免覆蓋已有版本。
+- glTF 請同時選取同層 .bin 與圖片，僅支援可封裝的本機組合。.blend 僅檔頭檢查和保存。圖集可選取 PNG 和 JSON，例如 `{"format":"assetforge-sprite-1","columns":8,"rows":4,"frameMs":125}`。生成規格使用 assetforge-spec-1 和 params。未知 JSON、腳本與外部 URI 不直接載入。檔案檢查不保證陌生檔案的權利或所有內容安全。
+- 參考指定 Notion 技術索引和 Advanced Game Architecture 的圖集、程序材質與視覺驗收方向。保留 M00 原始圖集、相同種子和輸出契約，縮圖僅用於檢索。未接入 AI 或增加付費服務。
+
 # 暮誓聖堂｜M00 技術決策
 
 美術基準採靛藍夜鋼、暖黃銅、酒紅皮革、青色魂晶與菱形刻紋。比例以公尺為單位。固定 seed 187，預設鏡頭、各向光源與相同光照參數的輸出保留在 evidence/。此主題只適用本輪。

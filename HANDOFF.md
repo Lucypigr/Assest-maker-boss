@@ -1,3 +1,9 @@
+# M01 交接｜2026-12-23
+
+以 main b267dbcf 和已發布 228c24e 為基準，0.1.0 工作站沿用 M00 的 8 類生成器、Blender 4.3.2 母版、Babylon.js 8.56.2、TS 5.9.3、Vite 7.3.8。由製作選專案生成，素材開啟與版本對照，任務重試，傳輸備份。見 TESTING.md 及 m01/。保留 evidence/ 和 localStorage。無新增費用，維持 gh-pages 靜態部署。
+
+下一步先確認實機下載、還原、背景中斷與大型圖集。M02 尚未開始，後續建模接現有 AssetProvider、生成規格與 IndexedDB 儲存交易，不改正式輸出品質。未指定專案 Notion 日誌，未改寫共用技術庫。
+
 # M00 交接｜2026-12-23
 
 專案 Lucypigr/Assest-maker-boss，main 初始基準 d8034ec。0.0.1 候選包含八類原創樣本，詳見 README、TESTING、DESIGN 和 evidence。最新程式提交請使用 git log -1 -- src bridge public，Pages 來源以實際部署記錄為準。

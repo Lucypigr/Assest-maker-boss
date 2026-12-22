@@ -1,0 +1,62 @@
+{
+  "asset_id": "R06-187-2-48-39",
+  "resolutions": {
+    "BaseColor.png": [
+      512,
+      512
+    ],
+    "Normal.png": [
+      512,
+      512
+    ],
+    "Roughness.png": [
+      512,
+      512
+    ],
+    "Metallic.png": [
+      512,
+      512
+    ],
+    "preview.png": [
+      775,
+      565
+    ]
+  },
+  "type": "材質",
+  "source": "A · 本機程序生成",
+  "license": "原創素材，詳見 https://lucypigr.github.io/Assest-maker-boss/credits.txt",
+  "tools": "AssetForge 0.1.0 / Babylon.js 8.56.2",
+  "params": {
+    "kind": 6,
+    "seed": 187,
+    "value": 48,
+    "variant": 2,
+    "tone": 39
+  },
+  "seed": 187,
+  "ms": 4958,
+  "preview": "preview.png",
+  "status": "待逐件驗收",
+  "pending": [
+    "目標遊戲匯入",
+    "iPhone 實機"
+  ],
+  "maps": [
+    "BaseColor",
+    "Normal",
+    "Roughness",
+    "Metallic"
+  ],
+  "colorSpace": "BaseColor sRGB, others linear / OpenGL +Y",
+  "materials": 1,
+  "triangles": 10000,
+  "bytes": {
+    "BaseColor.png": 378210,
+    "Normal.png": 471878,
+    "Roughness.png": 255288,
+    "Metallic.png": 2227,
+    "preview.png": 231667
+  },
+  "record": "3077fde0-f22c-4335-aec8-4df4a1c4daa4",
+  "version": 1
+}

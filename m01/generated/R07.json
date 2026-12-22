@@ -1,0 +1,68 @@
+{
+  "asset_id": "R07-187-0-36-39",
+  "resolutions": {
+    "flame.png": [
+      1024,
+      1024
+    ],
+    "frost.png": [
+      1024,
+      1024
+    ],
+    "storm.png": [
+      1024,
+      1024
+    ],
+    "preview.png": [
+      512,
+      512
+    ]
+  },
+  "type": "技能特效",
+  "source": "A · 本機程序生成",
+  "license": "原創素材，詳見 https://lucypigr.github.io/Assest-maker-boss/credits.txt",
+  "tools": "AssetForge 0.1.0 / Babylon.js 8.56.2",
+  "params": {
+    "kind": 7,
+    "seed": 187,
+    "value": 36,
+    "variant": 0,
+    "tone": 39
+  },
+  "seed": 187,
+  "ms": 1991,
+  "preview": "preview.png",
+  "status": "待逐件驗收",
+  "pending": [
+    "目標遊戲匯入",
+    "iPhone 實機"
+  ],
+  "order": [
+    "flame",
+    "frost",
+    "storm"
+  ],
+  "selected": "flame",
+  "frameMs": [
+    58,
+    76,
+    39
+  ],
+  "columns": 4,
+  "frames": 16,
+  "cell": 256,
+  "pivot": [
+    0.5,
+    0.5546875
+  ],
+  "blend": "straight alpha, additive, row-major",
+  "loopGapFrames": 5,
+  "bytes": {
+    "flame.png": 506670,
+    "frost.png": 391366,
+    "storm.png": 401055,
+    "preview.png": 44376
+  },
+  "record": "dec66826-fb86-4979-a669-d95de10d1ba9",
+  "version": 1
+}

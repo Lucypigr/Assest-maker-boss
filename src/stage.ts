@@ -6,9 +6,36 @@ let engine: BABYLON.Engine,
   key: BABYLON.DirectionalLight;
 export const stage = document.querySelector<HTMLCanvasElement>("#gl")!;
 export function dispose() {
+  for (const h of skeletons) h.dispose();
+  skeletons = [];
+  original.clear();
+  neutral = undefined;
+  grid = undefined;
+  pan = false;
+  baking = false;
+  displayRadius = 0;
   scene?.dispose();
 }
+// Keep the capture at least as large as the 1024 × 760 M00 reference viewport.
+// Match that reference aspect for model inspection shots, independent of the inspector width.
+let captureRadius = 1,
+  displayRadius = 0;
+export function captureSize() {
+  if (!displayRadius) displayRadius = cam.radius;
+  cam.radius = captureRadius;
+  const scale = Math.max(
+    1,
+    engine.getRenderWidth() / 584,
+    engine.getRenderHeight() / 426,
+  );
+  engine.setSize(Math.round(584 * scale), Math.round(426 * scale));
+  render();
+}
 export function resize() {
+  if (displayRadius) {
+    cam.radius = displayRadius;
+    displayRadius = 0;
+  }
   if (engine && stage.clientWidth)
     engine.setSize(
       Math.round(stage.clientWidth * Math.min(devicePixelRatio, 1.5)),
@@ -16,7 +43,10 @@ export function resize() {
     );
 }
 export function render() {
-  if (scene && !scene.isDisposed) scene.render();
+  if (scene && !scene.isDisposed) {
+    ortho();
+    scene.render();
+  }
 }
 export function play(action: string, live: boolean) {
   for (let g of scene.animationGroups) {
@@ -26,6 +56,7 @@ export function play(action: string, live: boolean) {
   }
 }
 export function angle(a: number) {
+  cam.beta = scene.getMeshByName("floor") ? 1.24 : 1.39;
   cam.alpha = a + Math.PI / 2;
   render();
 }
@@ -45,7 +76,7 @@ export async function open(file?: Blob, maps?: HTMLCanvasElement[], kind = 1) {
   cam = new B.ArcRotateCamera("orbit", -1.34, 1.39, 4, B.Vector3.Zero(), scene);
   cam.attachControl(stage, false);
   cam.minZ = 0.01;
-  cam.panningSensibility = 0;
+  cam.panningSensibility = 260;
   cam.wheelDeltaPercentage = 0.013;
   cam.pinchDeltaPercentage = 0.006;
   const hemi = new B.HemisphericLight("sky", new B.Vector3(0.2, 1, 0), scene);
@@ -113,6 +144,7 @@ export async function open(file?: Blob, maps?: HTMLCanvasElement[], kind = 1) {
     center = box.max.add(box.min).scale(0.5),
     size = box.max.subtract(box.min);
   const h = Math.max(size.y, size.x / engine.getAspectRatio(cam), size.z * 0.6);
+  captureRadius = Math.max(size.y, size.x / (584 / 426), size.z * 0.6) * 1.59;
   cam.target = center;
   cam.radius = h * 1.59;
   cam.lowerRadiusLimit = h * 0.37;
@@ -160,6 +192,7 @@ export async function bake(
 ) {
   const sheet = canvas(n * 8, n * 12),
     ctx = sheet.getContext("2d", { willReadFrequently: true })!;
+  baking = true;
   engine.setSize(n, n);
   cam.mode = B.Camera.ORTHOGRAPHIC_CAMERA;
   cam.target.set(0, 0.92, 0);
@@ -197,4 +230,97 @@ export async function bake(
     ctx.putImageData(img, 0, 0);
   }
   return sheet;
+}
+let grid: BABYLON.LinesMesh | undefined;
+let skeletons: BABYLON.Debug.SkeletonViewer[] = [];
+export function info() {
+  return {
+    bones: scene.skeletons.reduce((n, s) => n + s.bones.length, 0),
+    clips: scene.animationGroups.map((g) => g.name),
+    skeleton: scene.skeletons.length > 0,
+  };
+}
+export function view(which: string) {
+  if (which === "頂視") {
+    cam.alpha = Math.PI / 2;
+    cam.beta = 0.001;
+  }
+  if (which === "正交") {
+    cam.mode =
+      cam.mode === B.Camera.ORTHOGRAPHIC_CAMERA
+        ? B.Camera.PERSPECTIVE_CAMERA
+        : B.Camera.ORTHOGRAPHIC_CAMERA;
+  }
+  if (which === "網格") {
+    if (grid) {
+      grid.setEnabled(!grid.isEnabled());
+    } else {
+      const lines = [],
+        r = cam.radius * 0.62,
+        y = scene.getWorldExtends().min.y - 0.001;
+      for (let i = -10; i <= 10; i++) {
+        const n = (i * r) / 10;
+        lines.push(
+          [new B.Vector3(-r, y, n), new B.Vector3(r, y, n)],
+          [new B.Vector3(n, y, -r), new B.Vector3(n, y, r)],
+        );
+      }
+      grid = B.MeshBuilder.CreateLineSystem("grid", { lines }, scene);
+      grid.color = new B.Color3(0.31, 0.39, 0.49);
+      grid.alpha = 0.6;
+      grid.isPickable = false;
+    }
+  }
+  if (which === "線框") scene.forceWireframe = !scene.forceWireframe;
+  if (which === "骨架") {
+    if (!skeletons.length)
+      for (const sk of scene.skeletons) {
+        const mesh = scene.meshes.find((m) => m.skeleton === sk);
+        if (mesh) {
+          const helper = new B.Debug.SkeletonViewer(sk, mesh, scene, true, 3, {
+            returnToRest: false,
+          });
+          helper.isEnabled = true;
+          skeletons.push(helper);
+        }
+      }
+    else for (const h of skeletons) h.isEnabled = !h.isEnabled;
+  }
+  if (which === "材質") {
+    if (original.size) {
+      for (const [mesh, m] of original) mesh.material = m;
+      original.clear();
+    } else {
+      neutral ??= new B.StandardMaterial("Inspection", scene);
+      neutral.diffuseColor = new B.Color3(0.48, 0.5, 0.53);
+      for (const mesh of scene.meshes)
+        if (mesh.material && mesh !== grid && mesh.name !== "floor") {
+          original.set(mesh, mesh.material);
+          mesh.material = neutral;
+        }
+    }
+  }
+  if (which === "平移") {
+    pan = !pan;
+    cam.detachControl();
+    cam.attachControl(false, false, pan ? 0 : 2);
+  }
+  if (which === "補光") key.intensity = key.intensity === 3.2 ? 6 : 3.2;
+  if (which === "放大") cam.radius *= 0.82;
+  if (which === "縮小") cam.radius *= 1.2;
+  render();
+}
+const original = new Map<BABYLON.AbstractMesh, BABYLON.Material>();
+let neutral: BABYLON.StandardMaterial | undefined;
+let pan = false,
+  baking = false;
+function ortho() {
+  if (cam.mode === B.Camera.ORTHOGRAPHIC_CAMERA && !baking) {
+    const h = cam.radius * Math.tan(cam.fov / 2),
+      w = h * engine.getAspectRatio(cam);
+    cam.orthoTop = h;
+    cam.orthoBottom = -h;
+    cam.orthoLeft = -w;
+    cam.orthoRight = w;
+  }
 }

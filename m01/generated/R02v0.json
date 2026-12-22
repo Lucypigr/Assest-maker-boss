@@ -1,0 +1,55 @@
+{
+  "asset_id": "R02-187-0-100-39",
+  "resolutions": {
+    "front.png": [
+      775,
+      565
+    ],
+    "side.png": [
+      775,
+      565
+    ],
+    "back.png": [
+      775,
+      565
+    ],
+    "preview.png": [
+      775,
+      565
+    ]
+  },
+  "type": "建築",
+  "source": "C+A · 原創 Blender 母版及瀏覽器衍生",
+  "license": "原創素材，詳見 https://lucypigr.github.io/Assest-maker-boss/credits.txt",
+  "tools": "AssetForge 0.1.0 / Babylon.js 8.56.2 / Blender 4.3.2",
+  "params": {
+    "kind": 2,
+    "seed": 187,
+    "value": 100,
+    "variant": 0,
+    "tone": 39
+  },
+  "seed": 187,
+  "ms": 6572,
+  "preview": "preview.png",
+  "status": "待逐件驗收",
+  "pending": [
+    "目標遊戲匯入",
+    "iPhone 實機"
+  ],
+  "template": "chapel",
+  "bones": 0,
+  "clips": [],
+  "materials": 7,
+  "triangles": 31516,
+  "skeleton": false,
+  "bytes": {
+    "chapel.glb": 2647660,
+    "front.png": 93138,
+    "side.png": 39178,
+    "back.png": 61453,
+    "preview.png": 128971
+  },
+  "record": "e2bb6887-1cd7-4b06-b3ce-a6ff6abf39d3",
+  "version": 1
+}

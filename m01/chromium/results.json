@@ -1,0 +1,71 @@
+[
+  {
+    "name": "M00 preference migration"
+  },
+  {
+    "name": "truncated archive",
+    "actual": "ZIP 過大或不完整"
+  },
+  {
+    "name": "traversal",
+    "actual": "不安全的路徑或檔名"
+  },
+  {
+    "name": "duplicate paths",
+    "actual": "ZIP 含重複檔案"
+  },
+  {
+    "name": "executable",
+    "actual": "未支援的檔案類型，已拒絕整包"
+  },
+  {
+    "name": "expanded size",
+    "actual": "ZIP 解壓容量超限"
+  },
+  {
+    "name": "bad CRC",
+    "actual": "ZIP 校驗失敗"
+  },
+  {
+    "name": "wrong magic",
+    "actual": "圖片標頭不完整"
+  },
+  {
+    "name": "unknown json",
+    "actual": "未知 JSON，僅支援 AssetForge 規格、素材紀錄或圖集描述"
+  },
+  {
+    "name": "missing external files",
+    "actual": "缺少本地貼圖或 buffer，請一起選取同層檔案"
+  },
+  {
+    "name": "remote URI denied",
+    "actual": "缺少本地貼圖或 buffer，請一起選取同層檔案"
+  },
+  {
+    "name": "complete local glTF"
+  },
+  {
+    "name": "blend, GLB, JPEG, WebP, sprite"
+  },
+  {
+    "name": "spec import"
+  },
+  {
+    "name": "queued cancellation and reload interruption"
+  },
+  {
+    "name": "interrupted retry and simulated visibility resume"
+  },
+  {
+    "name": "quota error and retry",
+    "quota": {
+      "quota": 10743640064,
+      "usage": 6221824,
+      "usageDetails": {
+        "indexedDB": 6221824
+      }
+    },
+    "mode": "injected QuotaExceededError"
+  }
+]

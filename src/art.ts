@@ -13,7 +13,13 @@ export const png = (c: HTMLCanvasElement) =>
   new Promise<Blob>((ok, no) =>
     c.toBlob((b) => (b ? ok(b) : no(Error("PNG 編碼失敗，請降低尺寸")))),
   );
-export function pbr(kind: number, seed: number, strength: number, n = 512) {
+export async function pbr(
+  kind: number,
+  seed: number,
+  strength: number,
+  n = 512,
+  signal?: AbortSignal,
+) {
   const r = random(seed),
     h = new Float32Array(n * n),
     grit = h.slice(),
@@ -40,6 +46,10 @@ export function pbr(kind: number, seed: number, strength: number, n = 512) {
   const oct = [4, 8, 16, 32, 64, 128, 256].map(noise);
   const cells = Array.from({ length: 24 }, () => [r(), r(), r()]);
   for (let i = 0; i < h.length; i++) {
+    if (i % 16384 === 0) {
+      signal?.throwIfAborted();
+      await new Promise((ok) => setTimeout(ok, 0));
+    }
     let x = ((i % n) / n + 0.118) % 1,
       y = (Math.floor(i / n) / n + 0.166) % 1,
       f = 0;
@@ -97,6 +107,10 @@ export function pbr(kind: number, seed: number, strength: number, n = 512) {
     [136, 78, 48],
   ][kind];
   for (let i = 0; i < h.length; i++) {
+    if (i % 16384 === 0) {
+      signal?.throwIfAborted();
+      await new Promise((ok) => setTimeout(ok, 0));
+    }
     let x = i % n,
       y = i - x,
       H = (u: number, v: number) => h[((u + n) % n) + ((v + n * n) % (n * n))];
