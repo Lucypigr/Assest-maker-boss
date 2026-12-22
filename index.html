@@ -7,79 +7,111 @@
       content="width=device-width,initial-scale=1,viewport-fit=cover"
     />
     <link rel="icon" href="data:," />
-    <title>AssetForge Studio · 暮誓工坊</title>
-    <script type="module" crossorigin src="./assets/index-B796q-i3.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-ClB3ykrG.css">
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'; connect-src 'self' blob: data:; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; worker-src 'self' blob:; object-src 'none'; base-uri 'none'"
+    />
+    <title>AssetForge Studio · 素材工作站</title>
+    <script type="module" crossorigin src="./assets/index-YjMnt8cJ.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BjmGJqSy.css">
   </head>
   <body>
     <header>
-      <svg width="36" height="38" viewBox="0 0 40 40" fill="#bbadff">
-        <path d="M2 31 17 4h7l14 27H27L17 13 7 31zm11 0 6-11 6 11z" /></svg
-      ><strong>AssetForge <span>Studio</span></strong
-      ><small>M00</small><a href="./credits.txt">素材授權 ↗</a>
+      <svg viewBox="0 0 40 40" width="36" height="36" fill="currentColor">
+        <path d="M2 34 19 3h4l15 31-12-5-7-14-8 15zM13 35l6-12 5 10-5 4z" />
+      </svg>
+      <strong>AssetForge <span>Studio</span></strong
+      ><small>v0.1.0</small>
+      <div class="grow"></div>
+      <button id="projectLabel" title="專案資料夾">所有素材</button
+      ><button id="storage" title="設定及儲存空間">本機儲存</button>
     </header>
     <main>
-      <div class="heading">
-        <div>
-          <label>COLLECTION　 /　 01</label>
-          <h1>暮誓聖堂</h1>
-        </div>
-        <span>暗黑奇幻　·　素材工作台</span>
+      <div id="rail">
+        <div id="menu"></div>
+        <div class="divider"></div>
+        <div class="caption">素材生成器</div>
+        <nav></nav>
       </div>
-      <nav></nav>
-      <section>
-        <article>
-          <div class="bar"><b id="name"></b><label id="tag"></label></div>
-          <div id="view">
-            <canvas id="gl"></canvas><canvas id="flat" hidden></canvas>
-            <div id="busy" hidden>
-              <span id="progress"></span><button id="cancel">取消</button>
+      <div id="desk">
+        <div id="categories">
+          <button id="choose">素材分類</button
+          ><button id="expand">生成參數</button>
+        </div>
+        <div id="workspace">
+          <article>
+            <div class="bar">
+              <label id="tag"></label><b id="name"></b>
+              <div class="grow"></div>
+              <button id="full" aria-label="全螢幕預覽"></button>
             </div>
-          </div>
-          <div id="controls"></div>
-        </article>
-        <aside>
-          <div class="bar">
-            <b>生成設定</b><button id="reset">還原預設</button>
-          </div>
-          <form>
-            <label>樣式<select id="variant"></select></label
-            ><label
-              >種子值　Seed
-              <div class="row">
-                <input
-                  id="seed"
-                  type="number"
-                  inputmode="numeric"
-                  min="0"
-                  max="999999"
-                  required
-                /><button type="button" id="roll" aria-label="隨機種子">
-                  ⤨
-                </button>
-              </div></label
-            >
-            <label
-              ><span id="param"></span><output></output
-              ><input type="range" id="value" /></label
-            ><label id="finish"
-              >表面粗糙度<output></output
-              ><input type="range" id="tone" min="12" max="98"
-            /></label>
-            <button id="generate">✦　重新生成</button>
-          </form>
-          <div id="status" role="status"></div>
-          <div id="downloads"></div>
-          <details>
-            <summary>來源、授權與生成紀錄</summary>
-            <pre></pre>
-          </details>
-        </aside>
+            <div id="view">
+              <canvas id="gl"></canvas><canvas id="flat" hidden></canvas>
+              <div id="busy" hidden>
+                <div id="progress"></div>
+                <progress max="100"></progress><button id="cancel">取消</button>
+              </div>
+            </div>
+            <div id="controls"></div>
+            <div id="tools"></div>
+            <div id="foot">
+              <span id="stats"></span><button id="jobsLink">任務</button>
+            </div>
+          </article>
+          <aside id="inspector">
+            <div class="bar">
+              <b>生成參數</b><button id="reset">還原預設</button>
+            </div>
+            <form>
+              <label>樣式<select id="variant"></select></label
+              ><label
+                >種子值　Seed
+                <div class="row">
+                  <input
+                    id="seed"
+                    type="number"
+                    inputmode="numeric"
+                    min="0"
+                    max="999999"
+                    required
+                  /><button type="button" id="roll" aria-label="隨機種子">
+                    ⤨
+                  </button>
+                </div></label
+              >
+              <label
+                ><span id="param"></span><output></output
+                ><input type="range" id="value" /></label
+              ><label id="finish"
+                >表面粗糙度<output></output
+                ><input type="range" id="tone" min="12" max="98"
+              /></label>
+              <label>存入專案<select id="target"></select></label>
+              <button id="generate">重新生成</button>
+            </form>
+            <div id="status" role="status"></div>
+            <div id="downloads"></div>
+            <details>
+              <summary>來源、授權與生成紀錄</summary>
+              <pre></pre>
+            </details>
+          </aside>
+        </div>
+        <div id="outputs"><div id="recent"></div></div>
+      </div>
+      <section id="panel" hidden>
+        <div class="bar">
+          <h2></h2>
+          <button id="closePanel">返回製作</button>
+        </div>
+        <div id="content"></div>
       </section>
-      <footer>
-        ASSETFORGE　/　M00　<span>瀏覽器本機運算　·　無雲端生成費用</span>
-      </footer>
     </main>
+    <div id="note" role="status" hidden></div>
+    <dialog id="edit">
+      <div id="editor"></div>
+      <button id="closeEdit">關閉</button>
+    </dialog>
     <script src="./babylon.js"></script>
     <script src="./gltf.js"></script>
   </body>
