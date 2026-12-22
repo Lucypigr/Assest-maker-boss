@@ -25,6 +25,12 @@ godot --headless --path tests --script import.gd -- "$PWD"/.work/import/*.glb
 |[量測](m01/measurements.json)|39 件混合清單，搜尋、分頁及批次操作合計 6560 ms，下載 43,573,763 bytes。六類預覽 282–1435 ms。觸控生成 537–26723 ms，最慢為動畫烘焙。Chromium JS heap 抽樣約 30–67 MiB，不含 GPU、整機和峰值。各輪有並行工作，僅供定位瓶頸。|
 
 初測修復暫時 WebKit Blob 寫入停滯、手機按鈕被導覽遮住和 VFX 輸出微差，改用位元組保存並恢復原繪製順序。乾淨還原使用全新瀏覽器環境。未驗證實機 Safari 持久化、鎖屏、低空間與「檔案」下載。尚需 iPhone 建專案、生成、重開、下載專案與完整備份，再用檔案選擇器還原。
+[正式站](https://lucypigr.github.io/Assest-maker-boss/) 程式 b5e1313，gh-pages 0702b37，[Pages 51145792150](https://github.com/Lucypigr/Assest-maker-boss/actions/runs/51145792150) 成功。回讀版本標記與 33 個檔案比對相符，正式入口 WebKit 軟體渲染八類直橫式操作通過。後續驗收紀錄提交不改變部署程式。
+
+[16 張正式站截圖與 SHA-256](m01/live) 以 `WK=1 VIEWPORT_ONLY=1 URL=https://lucypigr.github.io/Assest-maker-boss/ RESULT_DIR=m01/live npm test` 取得截圖。公開檔案比對包含 dist 的 26 檔、6 張驗收圖和 version.txt。Pages 內建流程提示 upload-artifact@v4 的 Node 20 相容性警告，平台以 Node 24 完成。沒有新增 workflow。
+
+執行 WebKit 工作流程後可再跑 `python tests/restore.py`。核對 2 專案、13 筆素材、3 筆任務與 1 組偏好。歷史任務可能指向使用者已移除的專案，還原只重建仍存在的關聯，不復活已刪專案。
+
 
 # M00｜驗收與重建
 

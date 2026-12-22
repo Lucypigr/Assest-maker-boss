@@ -3,6 +3,8 @@
 ## 2026-12-23　0.1.0／M01
 
 從 b267dbcf 接續。工作站加入 IndexedDB、專案共用、任務中斷與重試、檢視器及本地檔案交換。保留 M00 全部母版。18 包 63 個正式檔一致，WebKit 39 件壓測與乾淨環境備份還原通過，詳見 [驗收](../TESTING.md)。實機 Safari 儲存和下載仍待確認。
+[正式站](https://lucypigr.github.io/Assest-maker-boss/) 程式 b5e1313，gh-pages 0702b37，[Pages 51145792150](https://github.com/Lucypigr/Assest-maker-boss/actions/runs/51145792150) 成功。回讀版本標記與 33 個檔案比對相符，正式入口 WebKit 軟體渲染八類直橫式操作通過。後續驗收紀錄提交不改變部署程式。
+
 
 ## 2026-12-23　0.0.1／M00
 
