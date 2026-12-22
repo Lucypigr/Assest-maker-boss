@@ -6,6 +6,8 @@ let engine: BABYLON.Engine,
   key: BABYLON.DirectionalLight;
 export const stage = document.querySelector<HTMLCanvasElement>("#gl")!;
 export function dispose() {
+  contacts.clear();
+  pinching = false;
   for (const h of skeletons) h.dispose();
   skeletons = [];
   original.clear();
@@ -18,16 +20,19 @@ export function dispose() {
 }
 // Keep the capture at least as large as the 1024 × 760 M00 reference viewport.
 // Match that reference aspect for model inspection shots, independent of the inspector width.
+let studio = false;
 let captureRadius = 1,
   displayRadius = 0;
 export function captureSize() {
   if (!displayRadius) displayRadius = cam.radius;
   cam.radius = captureRadius;
-  const scale = Math.max(
-    1,
-    engine.getRenderWidth() / 584,
-    engine.getRenderHeight() / 426,
-  );
+  const scale = studio
+    ? 1
+    : Math.max(
+        1,
+        engine.getRenderWidth() / 584,
+        engine.getRenderHeight() / 426,
+      );
   engine.setSize(Math.round(584 * scale), Math.round(426 * scale));
   render();
 }
@@ -38,9 +43,16 @@ export function resize() {
   }
   if (engine && stage.clientWidth)
     engine.setSize(
-      Math.round(stage.clientWidth * Math.min(devicePixelRatio, 1.5)),
-      Math.round(stage.clientHeight * Math.min(devicePixelRatio, 1.5)),
+      Math.round(
+        stage.clientWidth * Math.min(devicePixelRatio, studio ? 1.15 : 1.5),
+      ),
+      Math.round(
+        stage.clientHeight * Math.min(devicePixelRatio, studio ? 1.15 : 1.5),
+      ),
     );
+}
+export function orbit() {
+  cam.alpha += 0.012;
 }
 export function render() {
   if (scene && !scene.isDisposed) {
@@ -69,6 +81,7 @@ export async function open(file?: Blob, maps?: HTMLCanvasElement[], kind = 1) {
     preserveDrawingBuffer: true,
     stencil: true,
   });
+  studio = kind === 9;
   resize();
   dispose();
   scene = new B.Scene(engine);
@@ -292,7 +305,10 @@ export function view(which: string) {
       original.clear();
     } else {
       neutral ??= new B.StandardMaterial("Inspection", scene);
-      neutral.diffuseColor = new B.Color3(0.48, 0.5, 0.53);
+      neutral.diffuseColor = studio
+        ? new B.Color3(0.135, 0.145, 0.16)
+        : new B.Color3(0.48, 0.5, 0.53);
+      if (studio) neutral.specularColor = new B.Color3(0.05, 0.05, 0.05);
       for (const mesh of scene.meshes)
         if (mesh.material && mesh !== grid && mesh.name !== "floor") {
           original.set(mesh, mesh.material);
@@ -324,3 +340,58 @@ function ortho() {
     cam.orthoRight = w;
   }
 }
+
+// Handle a two-finger pinch independently of Babylon's primary-pointer rotation.
+// Ignore the remaining finger until release so it can't produce an orbit jump.
+const contacts = new Map<number, PointerEvent>();
+let pinching = false;
+function distance() {
+  const [a, b] = contacts.values();
+  return Math.hypot(a.clientX - b.clientX, a.clientY - b.clientY);
+}
+stage.addEventListener(
+  "pointerdown",
+  (e) => {
+    if (!studio || e.pointerType !== "touch" || !scene || scene.isDisposed)
+      return;
+    contacts.set(e.pointerId, e);
+    if (contacts.size > 1) {
+      pinching = true;
+      cam.inertialAlphaOffset =
+        cam.inertialBetaOffset =
+        cam.inertialRadiusOffset =
+          0;
+      e.stopImmediatePropagation();
+    }
+  },
+  true,
+);
+stage.addEventListener(
+  "pointermove",
+  (e) => {
+    if (!contacts.has(e.pointerId)) return;
+    const d = contacts.size === 2 ? distance() : 0;
+    contacts.set(e.pointerId, e);
+    if (!pinching) return;
+    e.stopImmediatePropagation();
+    const next = contacts.size === 2 ? distance() : 0;
+    if (d > 4 && next > 4) {
+      cam.radius = Math.min(
+        cam.upperRadiusLimit!,
+        Math.max(cam.lowerRadiusLimit!, (cam.radius * d) / next),
+      );
+      render();
+    }
+  },
+  true,
+);
+function release(e: PointerEvent) {
+  if (!contacts.delete(e.pointerId)) return;
+  if (!contacts.size) pinching = false;
+}
+for (const type of [
+  "pointerup",
+  "pointercancel",
+  "lostpointercapture",
+] as const)
+  stage.addEventListener(type, release, true);

@@ -1,0 +1,8 @@
+CHECK sword.glb sword 3804 7
+CHECK model.gltf sword 3804 7
+CHECK arch.glb arch 13640 7
+CHECK model.gltf arch 13640 7
+CHECK coffer.glb coffer 14728 7
+CHECK model.gltf coffer 14728 7
+CHECK sentinel.glb sentinel 28588 7
+CHECK model.gltf sentinel 28588 7

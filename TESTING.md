@@ -1,3 +1,31 @@
+# M02｜0.2.0 驗收，2026-12-23（台灣）
+
+基準 974514d。Linux 軟體渲染，npm ci 後使用鎖檔版本、系統 Chromium、Playwright WebKit、Blender 4.3.2、Godot 4.7.2、NumPy、Pillow 與 X11。以下指令在庫根執行。重建會改寫測試產物，請在獨立工作樹操作。使用既有套件時可以跳過 Blender 母模重建。
+
+```bash
+mkdir -p .work/m02 m02/godot m02/compare
+blender -b -t 3 --python-exit-code 1 -P bridge/relief.py
+blender -b -t 3 --python-exit-code 1 -P bridge/forge.py --
+python bridge/basis.py public/forge/*.glb
+npm run build
+MODELS=$(seq -s, 0 17) node tests/factory.mjs
+MODELS=0,8,11,17 HIGH=1 node tests/factory.mjs
+python tests/mesh.py .work/m02/batch
+python tests/report.py .work/m02/batch
+WK=1 MODELS=0,8,11,17,1,2,3,4,5,6,7,9,10,12,13,14,15,16 OUT=.work/m02/final node tests/models.mjs
+node tests/mobile.mjs
+blender -b -t 2 --python-exit-code 1 -P tests/blender.py -- .work/m02/final/raw
+godot --audio-driver Dummy --display-driver x11 --rendering-method gl_compatibility --resolution 720x720 --path tests --script render.gd -- "$PWD/m02/godot" "$PWD"/m02/models/*.glb
+python tests/gallery.py
+```
+
+- tsc、Vite 通過。兩個靜態 Babylon script 由 vendor.mjs 提供。Chromium 18 件各五種條件，預設、種子、幾何修改、另一風格與組件的標準版、重複預設。另測四件 2048。94 個輸出 glTF Validator 零錯誤、零警告。預設重跑逐位元組相同。網格測試排除整體軸縮放，再量測位置差異、非零面積、有限值及法線切線。見 [生成大小](m02/factory.txt)、[網格](m02/geometry.txt)、[模型與雜湊](m02/models.json)。
+- [WebKit](m02/mobile/results.json) 透過 390 × 844 觸控介面切換原型、下載 GLB、驗證內容，四件另取得 844 × 390 橫式畫面和兩種 ZIP。先前守衛在捲動後直接讀取畫布曾出現透明幀，測試改在可見範圍取樣並拒絕空白結果。[攻擊](m02/attack.jpg) 為連續擷取，非固定時間間隔。Chromium [手勢及資源](m02/metrics.json) 在 390 × 844 透過 CDP 送出觸控，讀取 Babylon 相機角度及半徑。原先雙指被當作旋轉，改由模型畫布追蹤兩個 Pointer。另驗證參數、重開、配方、GLB、外部 glTF ZIP、完整 ZIP 與備份還原。
+- [Godot](m02/godot.txt) 透過 Xvfb、Mesa llvmpipe 實際渲染全部高精細樣本，檢查材質貼圖、尺度、17 骨及三段動畫。[Blender](m02/blender.txt) 讀回四組 GLB 和拆分 glTF。[對照](m02/comparison.jpg) 使用 tests/compare.gd，與 render.gd 同環境，參數改為 M00 解包目錄和 m02/models。前者將 vow.glb、sentinel.glb、chapel.glb 分別命名 old-sword.glb、old-sentinel.glb、old-chapel.glb。各對取共同邊界，720 × 720，同鏡頭同光，0 為舊、1 為新。會堂造型和大小改變，舊版部分窗格細節較多，非全項提升。獨立拱門與寶箱沒有 M00 同款基準。
+- M00／M01 依下章跑回歸，分別設定 RESULT_DIR 至獨立暫存目錄，QUALITY=m02/compat.json。[18 包 63 個正式檔](m02/compat.json) 位元組或解碼 RGBA 完全一致，預覽只驗有效性與尺寸。另跑 PNG、GLB、手機八類、21 項操作、17 項安全及異常、8 組資料流程。涵蓋 39 件混合庫、13 筆 120 檔還原與 2 個專案。最後兩處只改 M02 手勢與檢視灰模，重跑受影響手機流程。沒有清除舊資料。
+- [回歸摘要](m02/regression.json)。最後 WebKit 18 件生成 1.934～11.915 秒，載入 0.326～1.579 秒。Chromium 長劍自轉 3.66 秒記錄 23 次場景幀更新，未測實際顯示器呈現率。7,405,568 texels 是 Babylon 快取計數，不含所有 GPU 緩衝。測試曾因重複進入傳輸而選檔後逾時，改在原表單確認檔名後還原。43,475,245 bytes 備份合併後 6 筆變為 12 筆，核對包內原始 GLB。部分多角度預覽緊貼畫面邊界，檢視全貌可縮小或查看 Godot 圖。
+- 軟體渲染和 JS heap 不代表 iPhone 的 RAM、VRAM 或幀率。尚需真機驗收長時間溫度、Safari 背景回復、下載到「檔案」及極端比例穿插。Unity 未測。通過格式檢查無法證明所有視角、UV 接縫或動畫無瑕。
+
 # M01｜0.1.0 驗收，2026-12-23（台灣）
 
 Linux 軟體渲染，Playwright 1.56.1 WebKit、系統 Chromium，Godot 4.7.2 headless。以 main b267dbcf 中的 evidence/ 為唯讀基準。npm ci 後準備 Playwright WebKit、/usr/bin/chromium、Pillow、NumPy 和 Godot。以下各組皆以結束碼 0 完成。建置會提示兩個傳統 Babylon script 由靜態目錄提供，已檢查實際載入。

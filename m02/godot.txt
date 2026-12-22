@@ -1,0 +1,26 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+WARNING: Could not set V-Sync mode, as changing V-Sync mode is not supported by the graphics driver.
+     at: set_use_vsync (platform/linuxbsd/x11/gl_manager_x11.cpp:372)
+OpenGL API 4.5 (Core Profile) Mesa 25.0.7-2+deb13u1 - Compatibility - Using Device: Mesa - llvmpipe (LLVM 19.1.7, 256 bits)
+
+arch.glb size (2.81, 3.312, 1.094907) surfaces 11
+axe.glb size (0.514172, 1.138372, 0.122608) surfaces 16
+barrel.glb size (0.718193, 0.925, 0.870503) surfaces 6
+bench.glb size (1.711396, 0.853, 0.887766) surfaces 7
+chapel.glb size (3.79052, 5.369311, 3.806707) surfaces 23
+chestplate.glb size (0.948248, 0.699, 0.536143) surfaces 9
+coffer.glb size (1.209751, 0.760039, 0.883252) surfaces 10
+helm.glb size (0.54191, 0.564, 0.427623) surfaces 9
+knife.glb size (0.354908, 0.745, 0.12822) surfaces 15
+lamp.glb size (0.409159, 0.966, 0.418977) surfaces 5
+rock.glb size (2.855276, 1.629225, 2.459329) surfaces 4
+roof.glb size (3.677417, 2.12472, 3.800097) surfaces 7
+sentinel.glb size (1.109645, 2.0425, 1.09146) surfaces 39
+Walk0.3
+Attack0.3
+Idle0.3
+shield.glb size (0.754369, 1.16326, 0.366401) surfaces 9
+staff.glb size (0.475959, 2.19589, 0.077647) surfaces 12
+sword.glb size (0.38589, 1.325, 0.12822) surfaces 15
+tree.glb size (5.170646, 4.940489, 4.581641) surfaces 6
+wall.glb size (2.995, 3.397, 0.824861) surfaces 9

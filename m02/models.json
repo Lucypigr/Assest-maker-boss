@@ -1,0 +1,1124 @@
+{
+  "sword": {
+    "fine": {
+      "triangles": 3804,
+      "size": 4416264,
+      "xyz": [
+        0.3859,
+        1.325,
+        0.1282
+      ],
+      "materials": [
+        "Edge",
+        "Night",
+        "Brass",
+        "Bronze",
+        "Soul",
+        "Hide",
+        "Steel"
+      ],
+      "maps": [
+        "Metal-BaseColor.png",
+        "Metal-Normal.png",
+        "Metal-ORM.png",
+        "Hide-BaseColor.png",
+        "Hide-Normal.png",
+        "Hide-ORM.png",
+        "Emission.png"
+      ],
+      "resolution": 1024,
+      "sha256": "221cd303cd90ec83fd7aef26eeae101d0cff7d1695d8bf0758a42e14dd7c68e2"
+    },
+    "standard_alt": {
+      "triangles": 2472,
+      "size": 4176852,
+      "xyz": [
+        0.4238,
+        1.325,
+        0.1282
+      ],
+      "materials": [
+        "Edge",
+        "Night",
+        "Brass",
+        "Soul",
+        "Hide",
+        "Bronze"
+      ],
+      "maps": [
+        "Metal-BaseColor.png",
+        "Metal-Normal.png",
+        "Metal-ORM.png",
+        "Hide-BaseColor.png",
+        "Hide-Normal.png",
+        "Hide-ORM.png",
+        "Emission.png"
+      ],
+      "resolution": 1024,
+      "sha256": "63547532e046692286841fd48ba1a1ee85394bf61079daf1add649bc9d3dca45"
+    },
+    "near": {
+      "triangles": 3456,
+      "size": 17189572,
+      "xyz": [
+        0.3589,
+        1.325,
+        0.1282
+      ],
+      "materials": [
+        "Edge",
+        "Night",
+        "Brass",
+        "Bronze",
+        "Soul",
+        "Hide",
+        "Steel"
+      ],
+      "maps": [
+        "Metal-BaseColor.png",
+        "Metal-Normal.png",
+        "Metal-ORM.png",
+        "Hide-BaseColor.png",
+        "Hide-Normal.png",
+        "Hide-ORM.png",
+        "Emission.png"
+      ],
+      "resolution": 2048,
+      "sha256": "b98ab0676d197cdc4cedb118059ecf82d0da0b095681fe1615504750599f1c47"
+    }
+  },
+  "axe": {
+    "fine": {
+      "triangles": 5196,
+      "size": 4423976,
+      "xyz": [
+        0.5142,
+        1.1384,
+        0.1226
+      ],
+      "materials": [
+        "Wood",
+        "Brass",
+        "Hide",
+        "Bronze",
+        "Night",
+        "Soul",
+        "Steel",
+        "Edge"
+      ],
+      "maps": [
+        "Metal-BaseColor.png",
+        "Metal-Normal.png",
+        "Metal-ORM.png",
+        "Wood-BaseColor.png",
+        "Wood-Normal.png",
+        "Wood-ORM.png",
+        "Emission.png"
+      ],
+      "resolution": 1024,
+      "sha256": "4039147e72bc160d3cd0467c0667d916c47abcbf09dcf4fefa6dae04414c2277"
+    },
+    "standard_alt": {
+      "triangles": 2620,
+      "size": 4166560,
+      "xyz": [
+        0.535,
+        1.1384,
+        0.1226
+      ],
+      "materials": [
+        "Wood",
+        "Brass",
+        "Hide",
+        "Bronze",
+        "Night",
+        "Soul",
+        "Steel",
+        "Edge"
+      ],
+      "maps": [
+        "Metal-BaseColor.png",
+        "Metal-Normal.png",
+        "Metal-ORM.png",
+        "Wood-BaseColor.png",
+        "Wood-Normal.png",
+        "Wood-ORM.png",
+        "Emission.png"
+      ],
+      "resolution": 1024,
+      "sha256": "e38ab24a477f42c666f8075c73a70032addb79654ba161c652cbf9a305961da8"
+    }
+  },
+  "knife": {
+    "fine": {
+      "triangles": 3756,
+      "size": 4409360,
+      "xyz": [
+        0.3549,
+        0.745,
+        0.1282
+      ],
+      "materials": [
+        "Edge",
+        "Night",
+        "Brass",
+        "Bronze",
+        "Soul",
+        "Hide",
+        "Steel"
+      ],
+      "maps": [
+        "Metal-BaseColor.png",
+        "Metal-Normal.png",
+        "Metal-ORM.png",
+        "Hide-BaseColor.png",
+        "Hide-Normal.png",
+        "Hide-ORM.png",
+        "Emission.png"
+      ],
+      "resolution": 1024,
+      "sha256": "1e337814b56e69070dfdea7da98f254f030d34c0344e92d7e17667851d7f7722"
+    },
+    "standard_alt": {
+      "triangles": 2424,
+      "size": 4170264,
+      "xyz": [
+        0.4234,
+        0.745,
+        0.1282
+      ],
+      "materials": [
+        "Edge",
+        "Night",
+        "Brass",
+        "Soul",
+        "Hide",
+        "Bronze"
+      ],
+      "maps": [
+        "Metal-BaseColor.png",
+        "Metal-Normal.png",
+        "Metal-ORM.png",
+        "Hide-BaseColor.png",
+        "Hide-Normal.png",
+        "Hide-ORM.png",
+        "Emission.png"
+      ],
+      "resolution": 1024,
+      "sha256": "5a0bc2ff9bff62daf4b49b89383007c89261b65339e11592ce194330637f25d8"
+    }
+  },
+  "staff": {
+    "fine": {
+      "triangles": 5900,
+      "size": 4520160,
+      "xyz": [
+        0.476,
+        2.1959,
+        0.0776
+      ],
+      "materials": [
+        "Wood",
+        "Brass",
+        "Hide",
+        "Bronze",
+        "Night",
+        "Steel",
+        "Soul"
+      ],
+      "maps": [
+        "Metal-BaseColor.png",
+        "Metal-Normal.png",
+        "Metal-ORM.png",
+        "Wood-BaseColor.png",
+        "Wood-Normal.png",
+        "Wood-ORM.png",
+        "Emission.png"
+      ],
+      "resolution": 1024,
+      "sha256": "94ad1ee63f000b2cd6dd248874993150ffe5066c9891eb83e71056c6e0ae0e82"
+    },
+    "standard_alt": {
+      "triangles": 3164,
+      "size": 4215064,
+      "xyz": [
+        0.5389,
+        2.1521,
+        0.0776
+      ],
+      "materials": [
+        "Wood",
+        "Brass",
+        "Hide",
+        "Bronze",
+        "Night",
+        "Steel",
+        "Soul"
+      ],
+      "maps": [
+        "Metal-BaseColor.png",
+        "Metal-Normal.png",
+        "Metal-ORM.png",
+        "Wood-BaseColor.png",
+        "Wood-Normal.png",
+        "Wood-ORM.png",
+        "Emission.png"
+      ],
+      "resolution": 1024,
+      "sha256": "f41b633ea5d1b1fcdbdceff68a763b3f87d22c837aaddd1ec075be933ffb8262"
+    }
+  },
+  "helm": {
+    "fine": {
+      "triangles": 2240,
+      "size": 4154860,
+      "xyz": [
+        0.5419,
+        0.564,
+        0.4276
+      ],
+      "materials": [
+        "Night",
+        "Steel",
+        "Brass",
+        "Soul",
+        "Bronze"
+      ],
+      "maps": [
+        "Metal-BaseColor.png",
+        "Metal-Normal.png",
+        "Metal-ORM.png",
+        "Hide-BaseColor.png",
+        "Hide-Normal.png",
+        "Hide-ORM.png",
+        "Emission.png"
+      ],
+      "resolution": 1024,
+      "sha256": "ec648201bc440d73c6815766591db7f48613485f519e80a555d4d0e691c51ebb"
+    },
+    "standard_alt": {
+      "triangles": 1284,
+      "size": 4057656,
+      "xyz": [
+        0.4248,
+        0.491,
+        0.4949
+      ],
+      "materials": [
+        "Night",
+        "Steel",
+        "Brass",
+        "Soul"
+      ],
+      "maps": [
+        "Metal-BaseColor.png",
+        "Metal-Normal.png",
+        "Metal-ORM.png",
+        "Hide-BaseColor.png",
+        "Hide-Normal.png",
+        "Hide-ORM.png",
+        "Emission.png"
+      ],
+      "resolution": 1024,
+      "sha256": "b8c5c2ec4d0e160c902ae160d6af647241076be0fbe1be275cc92c609317fb5b"
+    }
+  },
+  "shield": {
+    "fine": {
+      "triangles": 2228,
+      "size": 4223956,
+      "xyz": [
+        0.7544,
+        1.1633,
+        0.3664
+      ],
+      "materials": [
+        "Hide",
+        "Brass",
+        "Night",
+        "Steel",
+        "Soul"
+      ],
+      "maps": [
+        "Metal-BaseColor.png",
+        "Metal-Normal.png",
+        "Metal-ORM.png",
+        "Hide-BaseColor.png",
+        "Hide-Normal.png",
+        "Hide-ORM.png",
+        "Emission.png"
+      ],
+      "resolution": 1024,
+      "sha256": "778ffd63ce06d75fbbc0fd76275fff6cd79906374c455a1cbed55bc23ef6898d"
+    },
+    "standard_alt": {
+      "triangles": 1364,
+      "size": 4069028,
+      "xyz": [
+        0.86,
+        1.1633,
+        0.3664
+      ],
+      "materials": [
+        "Hide",
+        "Brass",
+        "Night",
+        "Steel",
+        "Bronze",
+        "Soul"
+      ],
+      "maps": [
+        "Metal-BaseColor.png",
+        "Metal-Normal.png",
+        "Metal-ORM.png",
+        "Hide-BaseColor.png",
+        "Hide-Normal.png",
+        "Hide-ORM.png",
+        "Emission.png"
+      ],
+      "resolution": 1024,
+      "sha256": "a92a7b40f47ad5771d38437e0e56b1a943e367669832833f911d1dc56007d92b"
+    }
+  },
+  "chestplate": {
+    "fine": {
+      "triangles": 5836,
+      "size": 4690932,
+      "xyz": [
+        0.9482,
+        0.699,
+        0.5361
+      ],
+      "materials": [
+        "Night",
+        "Steel",
+        "Brass",
+        "Bronze",
+        "Soul"
+      ],
+      "maps": [
+        "Metal-BaseColor.png",
+        "Metal-Normal.png",
+        "Metal-ORM.png",
+        "Hide-BaseColor.png",
+        "Hide-Normal.png",
+        "Hide-ORM.png",
+        "Emission.png"
+      ],
+      "resolution": 1024,
+      "sha256": "d4b32540ceb89a6bfd60df64ee4c2fdbc4ac2e63211b7a1b8fa1a17e1c2846e3"
+    },
+    "standard_alt": {
+      "triangles": 2612,
+      "size": 4359740,
+      "xyz": [
+        0.7184,
+        0.729,
+        0.5361
+      ],
+      "materials": [
+        "Night",
+        "Steel",
+        "Brass",
+        "Wine",
+        "Soul"
+      ],
+      "maps": [
+        "Metal-BaseColor.png",
+        "Metal-Normal.png",
+        "Metal-ORM.png",
+        "Hide-BaseColor.png",
+        "Hide-Normal.png",
+        "Hide-ORM.png",
+        "Emission.png"
+      ],
+      "resolution": 1024,
+      "sha256": "8640e9b7fb5b72b912ffd1e0506003fc454ebce8b5e949dcde8b20f380867d2a"
+    }
+  },
+  "wall": {
+    "fine": {
+      "triangles": 7904,
+      "size": 4673776,
+      "xyz": [
+        2.995,
+        3.397,
+        0.8249
+      ],
+      "materials": [
+        "Stone",
+        "Granite",
+        "Slate",
+        "Bronze",
+        "Wood",
+        "Night",
+        "Brass",
+        "Soul"
+      ],
+      "maps": [
+        "Metal-BaseColor.png",
+        "Metal-Normal.png",
+        "Metal-ORM.png",
+        "Stone-BaseColor.png",
+        "Stone-Normal.png",
+        "Stone-ORM.png",
+        "Emission.png"
+      ],
+      "resolution": 1024,
+      "sha256": "9134c59e2aa3a2500d8d6738e1c989b1090fce750cd7f2e2bad7615eeefdd62d"
+    },
+    "standard_alt": {
+      "triangles": 4396,
+      "size": 4471596,
+      "xyz": [
+        3.4143,
+        3.397,
+        0.8249
+      ],
+      "materials": [
+        "Stone",
+        "Granite",
+        "Slate",
+        "Brass",
+        "Bronze",
+        "Soul"
+      ],
+      "maps": [
+        "Metal-BaseColor.png",
+        "Metal-Normal.png",
+        "Metal-ORM.png",
+        "Stone-BaseColor.png",
+        "Stone-Normal.png",
+        "Stone-ORM.png",
+        "Emission.png"
+      ],
+      "resolution": 1024,
+      "sha256": "1d207df49a683b43d7a427d6a7a2b116438d45e2b9c9364cff8f77e3a45c852e"
+    }
+  },
+  "arch": {
+    "fine": {
+      "triangles": 13640,
+      "size": 5451268,
+      "xyz": [
+        2.81,
+        3.312,
+        1.0949
+      ],
+      "materials": [
+        "Slate",
+        "Stone",
+        "Brass",
+        "Soul"
+      ],
+      "maps": [
+        "Metal-BaseColor.png",
+        "Metal-Normal.png",
+        "Metal-ORM.png",
+        "Stone-BaseColor.png",
+        "Stone-Normal.png",
+        "Stone-ORM.png",
+        "Emission.png"
+      ],
+      "resolution": 1024,
+      "sha256": "6107f60ed08949559e1e63d704e44f1c90e365f01bc790f2f86137bf8d76a941"
+    },
+    "standard_alt": {
+      "triangles": 6648,
+      "size": 4720952,
+      "xyz": [
+        3.2034,
+        3.312,
+        1.0949
+      ],
+      "materials": [
+        "Slate",
+        "Stone",
+        "Brass",
+        "Soul"
+      ],
+      "maps": [
+        "Metal-BaseColor.png",
+        "Metal-Normal.png",
+        "Metal-ORM.png",
+        "Stone-BaseColor.png",
+        "Stone-Normal.png",
+        "Stone-ORM.png",
+        "Emission.png"
+      ],
+      "resolution": 1024,
+      "sha256": "44983e1c0581d5e0b97c06884b5fc4d8a07796dad681dfc106a48f30cf2676d2"
+    },
+    "near": {
+      "triangles": 12008,
+      "size": 18219096,
+      "xyz": [
+        2.6133,
+        3.312,
+        1.0949
+      ],
+      "materials": [
+        "Slate",
+        "Stone",
+        "Brass",
+        "Soul"
+      ],
+      "maps": [
+        "Metal-BaseColor.png",
+        "Metal-Normal.png",
+        "Metal-ORM.png",
+        "Stone-BaseColor.png",
+        "Stone-Normal.png",
+        "Stone-ORM.png",
+        "Emission.png"
+      ],
+      "resolution": 2048,
+      "sha256": "62645cea11380d4f775aba452d73a6b7e0e61d596a1cdc65e5fa06f98189798f"
+    }
+  },
+  "roof": {
+    "fine": {
+      "triangles": 17292,
+      "size": 5309392,
+      "xyz": [
+        3.6774,
+        2.1247,
+        3.8001
+      ],
+      "materials": [
+        "Wood",
+        "Night",
+        "Bronze",
+        "Slate",
+        "Tile",
+        "Brass"
+      ],
+      "maps": [
+        "Metal-BaseColor.png",
+        "Metal-Normal.png",
+        "Metal-ORM.png",
+        "Stone-BaseColor.png",
+        "Stone-Normal.png",
+        "Stone-ORM.png"
+      ],
+      "resolution": 1024,
+      "sha256": "b62ad3086785b7c26da79a4e93975acd3be91ea72834f3985185137b653880ff"
+    },
+    "standard_alt": {
+      "triangles": 5652,
+      "size": 4477868,
+      "xyz": [
+        4.1923,
+        1.7573,
+        3.856
+      ],
+      "materials": [
+        "Wood",
+        "Night",
+        "Bronze",
+        "Slate",
+        "Tile"
+      ],
+      "maps": [
+        "Metal-BaseColor.png",
+        "Metal-Normal.png",
+        "Metal-ORM.png",
+        "Stone-BaseColor.png",
+        "Stone-Normal.png",
+        "Stone-ORM.png"
+      ],
+      "resolution": 1024,
+      "sha256": "c1e01fd16221ac938d9e2e764eb5d2ffd38aa49b8148a3f336fd4e04b8c6ce58"
+    }
+  },
+  "chapel": {
+    "fine": {
+      "triangles": 36356,
+      "size": 7154224,
+      "xyz": [
+        3.7905,
+        5.3693,
+        3.8067
+      ],
+      "materials": [
+        "Stone",
+        "Granite",
+        "Slate",
+        "Bronze",
+        "Wood",
+        "Night",
+        "Brass",
+        "Soul",
+        "Tile"
+      ],
+      "maps": [
+        "Metal-BaseColor.png",
+        "Metal-Normal.png",
+        "Metal-ORM.png",
+        "Stone-BaseColor.png",
+        "Stone-Normal.png",
+        "Stone-ORM.png",
+        "Emission.png"
+      ],
+      "resolution": 1024,
+      "sha256": "63f68c03787e0f776fdb52f4f83652ec64f4418ba6c8426dc69fc599bd2bdf11"
+    },
+    "standard_alt": {
+      "triangles": 18264,
+      "size": 6084700,
+      "xyz": [
+        4.3212,
+        5.0019,
+        3.8532
+      ],
+      "materials": [
+        "Stone",
+        "Granite",
+        "Slate",
+        "Wood",
+        "Night",
+        "Brass",
+        "Bronze",
+        "Soul",
+        "Tile"
+      ],
+      "maps": [
+        "Metal-BaseColor.png",
+        "Metal-Normal.png",
+        "Metal-ORM.png",
+        "Stone-BaseColor.png",
+        "Stone-Normal.png",
+        "Stone-ORM.png",
+        "Emission.png"
+      ],
+      "resolution": 1024,
+      "sha256": "ff50db9f81683e07cd775e7715bea96ef24da24b8ad010f4a95b4fc5ac9411a8"
+    }
+  },
+  "coffer": {
+    "fine": {
+      "triangles": 14728,
+      "size": 5495096,
+      "xyz": [
+        1.2098,
+        0.76,
+        0.8833
+      ],
+      "materials": [
+        "Ash",
+        "Wood",
+        "Bronze",
+        "Night",
+        "Brass",
+        "Soul"
+      ],
+      "maps": [
+        "Metal-BaseColor.png",
+        "Metal-Normal.png",
+        "Metal-ORM.png",
+        "Wood-BaseColor.png",
+        "Wood-Normal.png",
+        "Wood-ORM.png",
+        "Emission.png"
+      ],
+      "resolution": 1024,
+      "sha256": "fe6c5309e2981a8de420bede7abf3a120365335c7769b207ab705f09ff8e4ebd"
+    },
+    "standard_alt": {
+      "triangles": 7052,
+      "size": 4677656,
+      "xyz": [
+        1.3791,
+        0.7548,
+        0.805
+      ],
+      "materials": [
+        "Ash",
+        "Wood",
+        "Bronze",
+        "Night",
+        "Brass"
+      ],
+      "maps": [
+        "Metal-BaseColor.png",
+        "Metal-Normal.png",
+        "Metal-ORM.png",
+        "Wood-BaseColor.png",
+        "Wood-Normal.png",
+        "Wood-ORM.png",
+        "Emission.png"
+      ],
+      "resolution": 1024,
+      "sha256": "2af7a46c8f2a8a62afb529c3dd0fdbf3ad8669441ae2af904f5571c45155d9d5"
+    },
+    "near": {
+      "triangles": 14728,
+      "size": 18261716,
+      "xyz": [
+        1.1251,
+        0.76,
+        0.8833
+      ],
+      "materials": [
+        "Ash",
+        "Wood",
+        "Bronze",
+        "Night",
+        "Brass",
+        "Soul"
+      ],
+      "maps": [
+        "Metal-BaseColor.png",
+        "Metal-Normal.png",
+        "Metal-ORM.png",
+        "Wood-BaseColor.png",
+        "Wood-Normal.png",
+        "Wood-ORM.png",
+        "Emission.png"
+      ],
+      "resolution": 2048,
+      "sha256": "09a944d38820f0edc9ae32c6e6f8b957135e4b0e154d2b05efadddceacd87592"
+    }
+  },
+  "bench": {
+    "fine": {
+      "triangles": 5244,
+      "size": 4373108,
+      "xyz": [
+        1.7114,
+        0.853,
+        0.8878
+      ],
+      "materials": [
+        "Wood",
+        "Night",
+        "Ash",
+        "Brass"
+      ],
+      "maps": [
+        "Metal-BaseColor.png",
+        "Metal-Normal.png",
+        "Metal-ORM.png",
+        "Wood-BaseColor.png",
+        "Wood-Normal.png",
+        "Wood-ORM.png"
+      ],
+      "resolution": 1024,
+      "sha256": "e02d8f0dda9498d1c25d65f8a8f543867ba651e9bce26a09b42ef2e565897f0f"
+    },
+    "standard_alt": {
+      "triangles": 2488,
+      "size": 4075692,
+      "xyz": [
+        1.951,
+        0.853,
+        0.8877
+      ],
+      "materials": [
+        "Wood",
+        "Night",
+        "Ash",
+        "Brass"
+      ],
+      "maps": [
+        "Metal-BaseColor.png",
+        "Metal-Normal.png",
+        "Metal-ORM.png",
+        "Wood-BaseColor.png",
+        "Wood-Normal.png",
+        "Wood-ORM.png"
+      ],
+      "resolution": 1024,
+      "sha256": "b410594a49f2c032eca27f9f99b15f3b748132c63151af14088b9f47372f9215"
+    }
+  },
+  "barrel": {
+    "fine": {
+      "triangles": 9012,
+      "size": 4707088,
+      "xyz": [
+        0.7182,
+        0.925,
+        0.8705
+      ],
+      "materials": [
+        "Ash",
+        "Wood",
+        "Night",
+        "Brass",
+        "Bronze"
+      ],
+      "maps": [
+        "Metal-BaseColor.png",
+        "Metal-Normal.png",
+        "Metal-ORM.png",
+        "Wood-BaseColor.png",
+        "Wood-Normal.png",
+        "Wood-ORM.png"
+      ],
+      "resolution": 1024,
+      "sha256": "067f170ab546f7ffc07a50b91392a1bfa8e734e676df859faf2406ffc66f6e5b"
+    },
+    "standard_alt": {
+      "triangles": 2228,
+      "size": 4023700,
+      "xyz": [
+        0.8187,
+        0.925,
+        0.8276
+      ],
+      "materials": [
+        "Ash",
+        "Wood",
+        "Night",
+        "Bronze",
+        "Brass"
+      ],
+      "maps": [
+        "Metal-BaseColor.png",
+        "Metal-Normal.png",
+        "Metal-ORM.png",
+        "Wood-BaseColor.png",
+        "Wood-Normal.png",
+        "Wood-ORM.png"
+      ],
+      "resolution": 1024,
+      "sha256": "1484fd19f7094f5f5827ef4e6f6c0becfad1bfd20ecf96bc83c30c63f721316d"
+    }
+  },
+  "lamp": {
+    "fine": {
+      "triangles": 3172,
+      "size": 4257428,
+      "xyz": [
+        0.4092,
+        0.966,
+        0.419
+      ],
+      "materials": [
+        "Night",
+        "Soul",
+        "Brass",
+        "Bronze"
+      ],
+      "maps": [
+        "Metal-BaseColor.png",
+        "Metal-Normal.png",
+        "Metal-ORM.png",
+        "Wood-BaseColor.png",
+        "Wood-Normal.png",
+        "Wood-ORM.png",
+        "Emission.png"
+      ],
+      "resolution": 1024,
+      "sha256": "d7a6ca18398983be8cacd7d1d96cd2220938220d3f39ab912842a4fbe8d03b57"
+    },
+    "standard_alt": {
+      "triangles": 1524,
+      "size": 4019176,
+      "xyz": [
+        0.4664,
+        0.9592,
+        0.419
+      ],
+      "materials": [
+        "Night",
+        "Soul",
+        "Brass"
+      ],
+      "maps": [
+        "Metal-BaseColor.png",
+        "Metal-Normal.png",
+        "Metal-ORM.png",
+        "Wood-BaseColor.png",
+        "Wood-Normal.png",
+        "Wood-ORM.png",
+        "Emission.png"
+      ],
+      "resolution": 1024,
+      "sha256": "08642c0d3ce4f051a549e1e0b0963926ff700fa35656858678496893174d2e60"
+    }
+  },
+  "rock": {
+    "fine": {
+      "triangles": 2432,
+      "size": 2308920,
+      "xyz": [
+        2.8553,
+        1.6292,
+        2.4593
+      ],
+      "materials": [
+        "Slate",
+        "Stone",
+        "Granite",
+        "Soul"
+      ],
+      "maps": [
+        "Stone-BaseColor.png",
+        "Stone-Normal.png",
+        "Stone-ORM.png",
+        "Emission.png"
+      ],
+      "resolution": 1024,
+      "sha256": "bed63ce6bb5002d415629025696965d5fe14191de03fd2b3b7cbc3f7673f81ae"
+    },
+    "standard_alt": {
+      "triangles": 704,
+      "size": 2091896,
+      "xyz": [
+        2.6064,
+        1.466,
+        2.1369
+      ],
+      "materials": [
+        "Slate",
+        "Stone"
+      ],
+      "maps": [
+        "Stone-BaseColor.png",
+        "Stone-Normal.png",
+        "Stone-ORM.png",
+        "Emission.png"
+      ],
+      "resolution": 1024,
+      "sha256": "59f34724730edd2940476eb27f527417304e0f268d0c6cdf9d4cd64c98650ac2"
+    }
+  },
+  "tree": {
+    "fine": {
+      "triangles": 17044,
+      "size": 4004448,
+      "xyz": [
+        5.1706,
+        4.9405,
+        4.5816
+      ],
+      "materials": [
+        "Bark",
+        "Wood",
+        "Jade",
+        "Leaf",
+        "Moss"
+      ],
+      "maps": [
+        "Bark-BaseColor.png",
+        "Bark-Normal.png",
+        "Bark-ORM.png"
+      ],
+      "resolution": 1024,
+      "sha256": "aa81410c1fbf30e9051beabd4448cb2f2d2bccb79e012ee37e5c7b8bd374b6a3"
+    },
+    "standard_alt": {
+      "triangles": 1928,
+      "size": 2796448,
+      "xyz": [
+        3.4807,
+        4.419,
+        3.0026
+      ],
+      "materials": [
+        "Bark"
+      ],
+      "maps": [
+        "Bark-BaseColor.png",
+        "Bark-Normal.png",
+        "Bark-ORM.png"
+      ],
+      "resolution": 1024,
+      "sha256": "f79bbd1e143e841b7be04ebe1af4b2aaba7dae469e1725b1bfeef16873236f36"
+    }
+  },
+  "sentinel": {
+    "fine": {
+      "triangles": 28588,
+      "size": 7906456,
+      "xyz": [
+        1.1096,
+        2.0425,
+        1.0915
+      ],
+      "materials": [
+        "Brass",
+        "Night",
+        "Bronze",
+        "Steel",
+        "Soul",
+        "Wine",
+        "Hide",
+        "Edge"
+      ],
+      "maps": [
+        "Metal-BaseColor.png",
+        "Metal-Normal.png",
+        "Metal-ORM.png",
+        "Cloth-BaseColor.png",
+        "Cloth-Normal.png",
+        "Cloth-ORM.png",
+        "Emission.png"
+      ],
+      "resolution": 1024,
+      "sha256": "62d5b92ac2f5a1c39bb96513bc9d5d262ec1a03c844605a7fcdb2a4c408eef40"
+    },
+    "standard_alt": {
+      "triangles": 24828,
+      "size": 7311884,
+      "xyz": [
+        1.1202,
+        2.0425,
+        1.0722
+      ],
+      "materials": [
+        "Brass",
+        "Night",
+        "Bronze",
+        "Steel",
+        "Soul",
+        "Wine",
+        "Hide",
+        "Edge"
+      ],
+      "maps": [
+        "Metal-BaseColor.png",
+        "Metal-Normal.png",
+        "Metal-ORM.png",
+        "Cloth-BaseColor.png",
+        "Cloth-Normal.png",
+        "Cloth-ORM.png",
+        "Emission.png"
+      ],
+      "resolution": 1024,
+      "sha256": "1141f5df3c5256159707c2b43f759b9b2f8cd5029b45ec1107f360e71585fac0"
+    },
+    "near": {
+      "triangles": 28196,
+      "size": 17251584,
+      "xyz": [
+        1.1096,
+        2.0425,
+        1.0722
+      ],
+      "materials": [
+        "Brass",
+        "Night",
+        "Bronze",
+        "Steel",
+        "Soul",
+        "Wine",
+        "Hide",
+        "Edge"
+      ],
+      "maps": [
+        "Metal-BaseColor.png",
+        "Metal-Normal.png",
+        "Metal-ORM.png",
+        "Cloth-BaseColor.png",
+        "Cloth-Normal.png",
+        "Cloth-ORM.png",
+        "Emission.png"
+      ],
+      "resolution": 2048,
+      "sha256": "1107565bd5a33dd9fd3a6e8d44b4b8dfb710337bc987d7e7049f27219696913e"
+    }
+  }
+}

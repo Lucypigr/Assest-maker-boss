@@ -1,3 +1,4 @@
+import { validRecipe } from "./recipe";
 import type { Params } from "./glb";
 import { canvas } from "./art";
 export type Files = Record<string, Blob>;
@@ -152,6 +153,7 @@ export const bounds = [
   [10, 95, 3],
   [16, 60, 3],
   [75, 100, 2],
+  [75, 135, 18],
 ];
 export function valid(p: Params) {
   if (
@@ -162,6 +164,7 @@ export function valid(p: Params) {
   const a = bounds[p.kind - 1];
   return (
     !!a &&
+    (p.kind !== 9 || validRecipe(p)) &&
     p.value >= a[0] &&
     p.value <= a[1] &&
     p.variant >= 0 &&

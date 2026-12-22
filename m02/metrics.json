@@ -1,0 +1,67 @@
+{
+  "report": [
+    {
+      "alpha": 1.9807963267948965,
+      "radius": 2.106750052124262,
+      "sceneCount": 1,
+      "textures": 8,
+      "texels": 7405568,
+      "heap": 64647162
+    },
+    {
+      "alpha": 1.2632327783121002,
+      "radius": 2.106750052124262,
+      "sceneCount": 1,
+      "textures": 8,
+      "texels": 7405568,
+      "heap": 58116230
+    },
+    {
+      "alpha": 1.7505341383121005,
+      "radius": 0.5852083478122951,
+      "sceneCount": 1,
+      "textures": 8,
+      "texels": 7405568,
+      "heap": 59234714
+    },
+    {
+      "alpha": 1.7505341383121005,
+      "radius": 0.5852083478122951,
+      "sceneCount": 1,
+      "textures": 8,
+      "texels": 7405568,
+      "heap": 59241146
+    },
+    {
+      "alpha": 1.9807963267948965,
+      "radius": 2.106750052124262,
+      "sceneCount": 1,
+      "textures": 8,
+      "texels": 7405568,
+      "heap": 67526240
+    },
+    {
+      "alpha": -1.3412208472165128,
+      "radius": 2.106750052124262,
+      "sceneCount": 1,
+      "textures": 8,
+      "texels": 7405568,
+      "heap": 33275341
+    },
+    {
+      "alpha": -1.3412208472165128,
+      "radius": 2.106750052124262,
+      "sceneCount": 1,
+      "textures": 8,
+      "texels": 7405568,
+      "heap": 48236709
+    }
+  ],
+  "frames": {
+    "frameCount": 23,
+    "ms": 3657.0999999996275
+  },
+  "before": 6,
+  "n": 12,
+  "size": 43475245
+}

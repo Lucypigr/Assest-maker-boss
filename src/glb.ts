@@ -1,4 +1,5 @@
 export type Params = {
+  forge?: import("./recipe").Recipe;
   kind: number;
   seed: number;
   value: number;

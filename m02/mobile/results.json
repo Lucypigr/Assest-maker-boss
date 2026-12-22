@@ -1,0 +1,330 @@
+[
+  {
+    "name": "sword",
+    "ms": 5923,
+    "loadMs": 1579,
+    "triangles": 3804,
+    "dimensions": [
+      0.3859,
+      1.325,
+      0.1282
+    ],
+    "materials": 7,
+    "textures": 7,
+    "size": 3009604,
+    "errors": 0,
+    "warnings": 0,
+    "bones": 0,
+    "clips": []
+  },
+  {
+    "name": "arch",
+    "ms": 5170,
+    "loadMs": 981,
+    "triangles": 13640,
+    "dimensions": [
+      2.81,
+      3.312,
+      1.0949
+    ],
+    "materials": 4,
+    "textures": 7,
+    "size": 4090948,
+    "errors": 0,
+    "warnings": 0,
+    "bones": 0,
+    "clips": []
+  },
+  {
+    "name": "coffer",
+    "ms": 11915,
+    "loadMs": 793,
+    "triangles": 14728,
+    "dimensions": [
+      1.2098,
+      0.76,
+      0.8833
+    ],
+    "materials": 6,
+    "textures": 7,
+    "size": 3972960,
+    "errors": 0,
+    "warnings": 0,
+    "bones": 0,
+    "clips": []
+  },
+  {
+    "name": "sentinel",
+    "ms": 4574,
+    "loadMs": 1071,
+    "triangles": 28588,
+    "dimensions": [
+      1.1096,
+      2.0425,
+      1.0915
+    ],
+    "materials": 8,
+    "textures": 7,
+    "size": 6649272,
+    "errors": 0,
+    "warnings": 0,
+    "bones": 17,
+    "clips": [
+      "Attack",
+      "Idle",
+      "Walk"
+    ]
+  },
+  {
+    "name": "axe",
+    "ms": 3340,
+    "loadMs": 517,
+    "triangles": 5196,
+    "dimensions": [
+      0.5142,
+      1.1384,
+      0.1226
+    ],
+    "materials": 8,
+    "textures": 7,
+    "size": 2901836,
+    "errors": 0,
+    "warnings": 0,
+    "bones": 0,
+    "clips": []
+  },
+  {
+    "name": "knife",
+    "ms": 2685,
+    "loadMs": 646,
+    "triangles": 3756,
+    "dimensions": [
+      0.3549,
+      0.745,
+      0.1282
+    ],
+    "materials": 7,
+    "textures": 7,
+    "size": 3002700,
+    "errors": 0,
+    "warnings": 0,
+    "bones": 0,
+    "clips": []
+  },
+  {
+    "name": "staff",
+    "ms": 3827,
+    "loadMs": 434,
+    "triangles": 5900,
+    "dimensions": [
+      0.476,
+      2.1959,
+      0.0776
+    ],
+    "materials": 7,
+    "textures": 7,
+    "size": 2998024,
+    "errors": 0,
+    "warnings": 0,
+    "bones": 0,
+    "clips": []
+  },
+  {
+    "name": "helm",
+    "ms": 2459,
+    "loadMs": 661,
+    "triangles": 2240,
+    "dimensions": [
+      0.5419,
+      0.564,
+      0.4276
+    ],
+    "materials": 5,
+    "textures": 7,
+    "size": 2748200,
+    "errors": 0,
+    "warnings": 0,
+    "bones": 0,
+    "clips": []
+  },
+  {
+    "name": "shield",
+    "ms": 4522,
+    "loadMs": 697,
+    "triangles": 2228,
+    "dimensions": [
+      0.7544,
+      1.1633,
+      0.3664
+    ],
+    "materials": 6,
+    "textures": 7,
+    "size": 2817296,
+    "errors": 0,
+    "warnings": 0,
+    "bones": 0,
+    "clips": []
+  },
+  {
+    "name": "chestplate",
+    "ms": 3064,
+    "loadMs": 653,
+    "triangles": 5836,
+    "dimensions": [
+      0.9482,
+      0.699,
+      0.5361
+    ],
+    "materials": 6,
+    "textures": 7,
+    "size": 3284272,
+    "errors": 0,
+    "warnings": 0,
+    "bones": 0,
+    "clips": []
+  },
+  {
+    "name": "wall",
+    "ms": 5620,
+    "loadMs": 779,
+    "triangles": 7904,
+    "dimensions": [
+      2.995,
+      3.397,
+      0.8249
+    ],
+    "materials": 8,
+    "textures": 7,
+    "size": 3313456,
+    "errors": 0,
+    "warnings": 0,
+    "bones": 0,
+    "clips": []
+  },
+  {
+    "name": "roof",
+    "ms": 6187,
+    "loadMs": 772,
+    "triangles": 17292,
+    "dimensions": [
+      3.6774,
+      2.1247,
+      3.8001
+    ],
+    "materials": 6,
+    "textures": 6,
+    "size": 3984480,
+    "errors": 0,
+    "warnings": 0,
+    "bones": 0,
+    "clips": []
+  },
+  {
+    "name": "chapel",
+    "ms": 5195,
+    "loadMs": 514,
+    "triangles": 36356,
+    "dimensions": [
+      3.7905,
+      5.3693,
+      3.8067
+    ],
+    "materials": 9,
+    "textures": 7,
+    "size": 5793904,
+    "errors": 0,
+    "warnings": 0,
+    "bones": 0,
+    "clips": []
+  },
+  {
+    "name": "bench",
+    "ms": 4879,
+    "loadMs": 674,
+    "triangles": 5244,
+    "dimensions": [
+      1.7114,
+      0.853,
+      0.8878
+    ],
+    "materials": 4,
+    "textures": 6,
+    "size": 2886380,
+    "errors": 0,
+    "warnings": 0,
+    "bones": 0,
+    "clips": []
+  },
+  {
+    "name": "barrel",
+    "ms": 5730,
+    "loadMs": 552,
+    "triangles": 9012,
+    "dimensions": [
+      0.7182,
+      0.925,
+      0.8705
+    ],
+    "materials": 5,
+    "textures": 6,
+    "size": 3220360,
+    "errors": 0,
+    "warnings": 0,
+    "bones": 0,
+    "clips": []
+  },
+  {
+    "name": "lamp",
+    "ms": 1934,
+    "loadMs": 559,
+    "triangles": 3172,
+    "dimensions": [
+      0.4092,
+      0.966,
+      0.419
+    ],
+    "materials": 4,
+    "textures": 7,
+    "size": 2735292,
+    "errors": 0,
+    "warnings": 0,
+    "bones": 0,
+    "clips": []
+  },
+  {
+    "name": "rock",
+    "ms": 3849,
+    "loadMs": 347,
+    "triangles": 2432,
+    "dimensions": [
+      2.8553,
+      1.6292,
+      2.4593
+    ],
+    "materials": 4,
+    "textures": 4,
+    "size": 1778376,
+    "errors": 0,
+    "warnings": 0,
+    "bones": 0,
+    "clips": []
+  },
+  {
+    "name": "tree",
+    "ms": 5007,
+    "loadMs": 326,
+    "triangles": 17044,
+    "dimensions": [
+      5.1706,
+      4.9405,
+      4.5816
+    ],
+    "materials": 5,
+    "textures": 3,
+    "size": 3526284,
+    "errors": 0,
+    "warnings": 0,
+    "bones": 0,
+    "clips": []
+  }
+]

@@ -1,0 +1,131 @@
+{
+  "regress": {
+    "exit": 0,
+    "cases": [
+      "R01",
+      "R01v1",
+      "R02",
+      "R02v0",
+      "R03",
+      "R03v0",
+      "R04",
+      "R04v0",
+      "R05",
+      "R05v1",
+      "R06",
+      "R06v1",
+      "R06v2",
+      "R07",
+      "R07v1",
+      "R07v2",
+      "R08",
+      "R08v1"
+    ]
+  },
+  "quality": {
+    "exit": 0,
+    "summary": "18 bundles, 63 payloads"
+  },
+  "png": {
+    "exit": 0
+  },
+  "glb": {
+    "exit": 0
+  },
+  "oldphone": {
+    "exit": 0,
+    "cases": [
+      "R01",
+      "R02",
+      "R03",
+      "R04",
+      "R05",
+      "R06",
+      "R07",
+      "R08"
+    ]
+  },
+  "paths": {
+    "exit": 0,
+    "passed": [
+      "seed R01",
+      "parameter R01",
+      "seed R02",
+      "parameter R02",
+      "seed R03",
+      "parameter R03",
+      "seed R05",
+      "parameter R05",
+      "map collision and route 28",
+      "seed R06",
+      "parameter R06",
+      "seed R07",
+      "parameter R07",
+      "VFX capture",
+      "seed R08",
+      "parameter R08",
+      "reload",
+      "range",
+      "cancel",
+      "503",
+      "retry"
+    ]
+  },
+  "sec": {
+    "exit": 0,
+    "passed": [
+      "M00 preference migration",
+      "truncated archive",
+      "traversal",
+      "duplicate paths",
+      "executable",
+      "expanded size",
+      "bad CRC",
+      "wrong magic",
+      "unknown json",
+      "missing external files",
+      "remote URI denied",
+      "complete local glTF",
+      "blend, GLB, JPEG, WebP, sprite",
+      "spec import",
+      "queued cancellation and reload interruption",
+      "interrupted retry and simulated visibility resume",
+      "quota error and retry"
+    ]
+  },
+  "library": {
+    "exit": 0,
+    "passed": [
+      "M00 preference migration",
+      "save, reload and original download",
+      "rename, tag, share, favorite, copy, delete and regenerate",
+      "project export, remove reference, re-import",
+      "M00 eight legacy ZIPs",
+      "mixed library paging, search and batch",
+      "on-demand previews",
+      "restored bytes match"
+    ]
+  },
+  "restore": {
+    "exit": 0,
+    "summary": "projects 2 matched\nitems 13 matched\njobs 3 matched\nprefs 1 matched"
+  },
+  "series": {
+    "exit": 0
+  },
+  "hi": {
+    "exit": 0
+  },
+  "gfinal": {
+    "exit": 0
+  },
+  "comp": {
+    "exit": 0
+  },
+  "build": {
+    "exit": 0
+  },
+  "lastbl": {
+    "exit": 0
+  }
+}

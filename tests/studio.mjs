@@ -42,7 +42,7 @@ const context = await browser.newContext({
   hasTouch: true,
 });
 let page = await context.newPage();
-const folder = "m01/" + (wk ? "workflows" : "chromium");
+const folder = process.env.RESULT_DIR || "m01/" + (wk ? "workflows" : "chromium");
 fs.mkdirSync(folder, { recursive: true });
 fs.mkdirSync(".work/imports", { recursive: true });
 const checks = [],

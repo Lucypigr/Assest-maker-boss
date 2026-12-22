@@ -1,5 +1,5 @@
 """Seed 187 reference regression. Compare production payloads independently of UI thumbnails."""
-import hashlib, json, pathlib, zipfile
+import os, hashlib, json, pathlib, zipfile
 from PIL import Image
 from io import BytesIO
 import numpy as np
@@ -31,8 +31,8 @@ def compare(path):
                 assert delta.max()==0,(path,name,delta.max())
                 result[name]='decoded RGBA identical'
     return result
-out=sorted(pathlib.Path('m01/generated').glob('R0*.zip'))
+out=sorted(pathlib.Path(os.environ.get("RESULT_DIR","m01/generated")).glob('R0*.zip'))
 assert len(out)==18,len(out)
 report={p.stem:compare(p) for p in out}
-pathlib.Path('m01/quality.json').write_text(json.dumps(report,indent=2))
+pathlib.Path(os.environ.get("QUALITY","m01/quality.json")).write_text(json.dumps(report,indent=2))
 print(len(report),'bundles,',sum(len(x) for x in report.values()),'payloads')

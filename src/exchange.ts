@@ -232,7 +232,7 @@ export function bundle(a: Item, files: Files): Files {
       review: a.review,
       projects: a.projects,
       usage:
-        "AssetForge 0.1 · 原始檔依副檔名開啟。圖集依列優先取樣，時間為毫秒，索引與混合模式見 metadata。",
+        "AssetForge 0.2 · 原始檔依副檔名開啟。圖集依列優先取樣，時間為毫秒，索引與混合模式見 metadata。",
       library: { ...info, meta: undefined },
     }),
   };
@@ -372,7 +372,8 @@ async function prepare(
       (m.selected ? m.selected + ".png" : Object.keys(m.bytes)[0]);
     check(Object.hasOwn(f, main));
     const kind = m.type === "JSON" ? 0 : m.params?.kind;
-    if (kind >= 1 && kind <= 3) check(ext(main) === "glb", "缺少 GLB");
+    if ((kind >= 1 && kind <= 3) || kind === 9)
+      check(ext(main) === "glb", "缺少 GLB");
     if (kind === 5) {
       check(
         m.w === 25 &&

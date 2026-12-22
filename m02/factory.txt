@@ -1,0 +1,94 @@
+sword  4416264
+sword -seed 4521536
+sword -edit 4416268
+sword -standard 4176852
+sword -repeat 4416264
+axe  4423976
+axe -seed 4545656
+axe -edit 4424056
+axe -standard 4166560
+axe -repeat 4423976
+knife  4409360
+knife -seed 4514640
+knife -edit 4409384
+knife -standard 4170264
+knife -repeat 4409360
+staff  4520160
+staff -seed 4641840
+staff -edit 4520156
+staff -standard 4215064
+staff -repeat 4520160
+helm  4154860
+helm -seed 4260144
+helm -edit 4154932
+helm -standard 4057656
+helm -repeat 4154860
+shield  4223956
+shield -seed 4329232
+shield -edit 4223944
+shield -standard 4069028
+shield -repeat 4223956
+chestplate  4690932
+chestplate -seed 4796200
+chestplate -edit 4690920
+chestplate -standard 4359740
+chestplate -repeat 4690932
+wall  4673776
+wall -seed 4790500
+wall -edit 4673776
+wall -standard 4471596
+wall -repeat 4673776
+arch  5451268
+arch -seed 5567996
+arch -edit 5451280
+arch -standard 4720952
+arch -repeat 5451268
+roof  5309392
+roof -seed 5426112
+roof -edit 5309384
+roof -standard 4477868
+roof -repeat 5309392
+chapel  7154224
+chapel -seed 7270948
+chapel -edit 7154224
+chapel -standard 6084700
+chapel -repeat 7154224
+coffer  5495096
+coffer -seed 5616764
+coffer -edit 5495088
+coffer -standard 4677656
+coffer -repeat 5495096
+bench  4373108
+bench -seed 4494768
+bench -edit 4373100
+bench -standard 4075692
+bench -repeat 4373108
+barrel  4707088
+barrel -seed 4828760
+barrel -edit 4707104
+barrel -standard 4023700
+barrel -repeat 4707088
+lamp  4257428
+lamp -seed 4379100
+lamp -edit 4257424
+lamp -standard 4019176
+lamp -repeat 4257428
+rock  2308920
+rock -seed 2361228
+rock -edit 2308920
+rock -standard 2091896
+rock -repeat 2308920
+tree  4004448
+tree -seed 4090344
+tree -edit 4004448
+tree -standard 2796448
+tree -repeat 4004448
+sentinel  7906456
+sentinel -seed 8135996
+sentinel -edit 7906456
+sentinel -standard 7311884
+sentinel -repeat 7906456
+sword -2048 17189572
+arch -2048 18219096
+coffer -2048 18261716
+sentinel -2048 17251584

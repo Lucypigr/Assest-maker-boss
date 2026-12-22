@@ -5,3 +5,4 @@ dist/
 *.log
 public/*.js
 tests/.godot/
+__pycache__/

@@ -1,3 +1,7 @@
+import { forge, external } from "./forge";
+import { titles, specId } from "./recipe";
+import { setupRecipe, readRecipe } from "./inspector";
+import { specFile } from "./exchange";
 import { canvas, png, dungeon, effect, pbr, icons } from "./art";
 import { model, type Params } from "./glb";
 import * as S from "./stage";
@@ -60,7 +64,10 @@ const specs: [string, string, string[], string, number, number, number][] = [
     36,
   ],
   ["圖示", "誓約徽記", ["冷光", "鎏金"], "圖案比例 %", 75, 100, 96],
+  ["模型", "暮誓工坊", titles, "長度／高度 %", 75, 135, 100],
 ];
+let spinning = false,
+  draftTimer = 0;
 let kind = 1,
   job: AbortController | null = null,
   live = false,
@@ -127,7 +134,8 @@ function animate(now: number) {
   if (document.hidden || job || !$("#panel").hidden || now - last < 30) return;
   if (live) elapsed += rate * Math.min(now - last, 120);
   last = now;
-  if (webgl && (live || now < until)) S.render();
+  if (webgl && spinning) S.orbit();
+  if (webgl && (spinning || live || now < until)) S.render();
   if (live) tick(elapsed);
 }
 requestAnimationFrame(animate);
@@ -174,6 +182,10 @@ function tool(title: string, f: (b: HTMLButtonElement) => void) {
   return button(title, f, tools);
 }
 function views() {
+  tool("自轉", (b) => {
+    spinning = !spinning;
+    b.classList.toggle("active", spinning);
+  });
   const names = [
     "頂視",
     "正交",
@@ -269,7 +281,11 @@ const provider: AssetProvider = {
       await new Promise((ok) => setTimeout(ok, 0));
       signal.throwIfAborted();
     };
-    if (k <= 4) {
+    if (k <= 4 || k === 9) {
+      const made =
+        !restore && k === 9
+          ? await forge(p, signal, files, progress)
+          : undefined;
       const m = restore
         ? {
             name: String(restore.meta.template || "model"),
@@ -277,7 +293,14 @@ const provider: AssetProvider = {
             bones: restore.meta.bones,
             clips: restore.meta.clips,
           }
-        : await model(p, signal);
+        : (made ?? (await model(p, signal)));
+      if (made)
+        Object.assign(meta, {
+          dimensions: made.dimensions,
+          components: made.components,
+          textures: made.textures,
+          recipe: 2,
+        });
       signal.throwIfAborted();
       Object.assign(meta, { template: m.name, bones: m.bones, clips: m.clips });
       if (!restore || k !== 4) {
@@ -285,6 +308,7 @@ const provider: AssetProvider = {
         flat.hidden = true;
         webgl = true;
         Object.assign(meta, await S.open(m.file, undefined, k), S.info());
+        if (made) meta.loadMs = Math.round(performance.now() - made.loadStart);
       }
       if (k === 4) {
         let sheet = canvas(1),
@@ -379,7 +403,7 @@ const provider: AssetProvider = {
       } else {
         if (!restore) files[m.name + ".glb"] = m.file;
         let action = "Idle";
-        if (k === 3) {
+        if (k === 3 || (k === 9 && v === 17)) {
           S.play(action, true);
           playback(() => S.play(action, live));
           choices(["待機", "行走", "攻擊"], (i) => {
@@ -394,7 +418,7 @@ const provider: AssetProvider = {
             S.angle((i * Math.PI) / 2);
             await add(["front", "side", "back"][i], S.stage);
           }
-        S.angle(k === 2 ? 0.55 : k === 1 ? 0.32 : 0);
+        S.angle(k === 2 ? 0.55 : k === 1 ? 0.32 : k === 9 ? 0.41 : 0);
         choices(["正面", "側面", "背面"], (i) => S.angle((i * Math.PI) / 2));
         if (k !== 3) button("斜視", () => S.angle(0.68));
       }
@@ -560,6 +584,7 @@ let active: Job | undefined,
   pumping = false,
   committing = false;
 function resetView() {
+  spinning = false;
   live = false;
   tick = () => {};
   elapsed = 0;
@@ -587,6 +612,7 @@ function resetView() {
 function currentParams(): Params {
   return {
     kind,
+    ...(kind === 9 ? { forge: readRecipe() } : {}),
     seed: seed.value === "" ? -1 : Number(seed.value),
     value: +value.value,
     variant: variant.selectedIndex,
@@ -595,10 +621,11 @@ function currentParams(): Params {
 }
 function labels() {
   document
-    .querySelectorAll("output")
+    .querySelectorAll<HTMLOutputElement>("form > label output")
     .forEach((o, i) => (o.value = (i ? tone : value).value));
 }
 function configure(k: number, p?: Params) {
+  clearTimeout(draftTimer);
   kind = k;
   const [name, , options, param, min, max, def] = specs[k - 1];
   variant.replaceChildren(...options.map((t) => new Option(t)));
@@ -608,7 +635,8 @@ function configure(k: number, p?: Params) {
   value.max = String(max);
   value.value = String(p?.value ?? def);
   tone.value = String(p?.tone ?? 39);
-  $("#finish").hidden = k > 4;
+  $("#finish").hidden = k > 4 && k !== 9;
+  setupRecipe(k, p);
   $("#param").textContent = param;
   labels();
   $("#choose").textContent = name + "　⌄";
@@ -619,7 +647,9 @@ function configure(k: number, p?: Params) {
 function title(k: number, name: string) {
   $("#name").textContent = name;
   $("#tag").textContent = k
-    ? "R0" + k + " / " + (k < 4 ? "GLB" : k === 6 ? "PBR" : "PNG")
+    ? k === 9
+      ? "M02 / GLB"
+      : "R0" + k + " / " + (k < 4 ? "GLB" : k === 6 ? "PBR" : "PNG")
     : "LOCAL";
 }
 function start(msg: string) {
@@ -662,6 +692,10 @@ async function display(
   download("素材包 ZIP", filename + ".zip", zip);
   download(ext(a.main).toUpperCase(), a.main, files[a.main]);
   download("JSON", filename + ".json", raw["asset.json"]);
+  if (k === 9 && m.params && ext(a.main) === "glb") {
+    download("配方", filename + "-recipe.json", specFile(m.params));
+    download("glTF ZIP", filename + "-gltf.zip", await external(files[a.main]));
+  }
   if (webgl) views();
   if (!webgl || k === 6) showFlat();
   const stats = [];
@@ -669,6 +703,11 @@ async function display(
     stats.push(
       Number(now.triangles).toLocaleString() + " 三角面",
       now.materials + " 材質",
+    );
+  if (k === 9 && Array.isArray(now.dimensions))
+    stats.push(
+      now.dimensions.join(" × ") + " m",
+      now.textures + " 張 " + m.params?.forge?.res + "px",
     );
   if (now.bones) stats.push(now.bones + " 骨骼");
   if (k === 7) stats.push("Alpha · 加法混合 · 16 格");
@@ -833,17 +872,24 @@ async function execute(j: Job) {
         resolutions[name] = [hdr.getUint32(0), hdr.getUint32(4)];
       }
     const m: Meta = {
-      asset_id: ["R0" + k, p.seed, p.variant, p.value, p.tone].join("-"),
+      asset_id:
+        k === 9
+          ? specId(p)
+          : ["R0" + k, p.seed, p.variant, p.value, p.tone].join("-"),
       resolutions,
       type: spec[0],
       source:
-        k <= 4 ? "C+A · 原創 Blender 母版及瀏覽器衍生" : "A · 本機程序生成",
+        k === 9
+          ? "A Blender 原型 · B 零件 · C 本機頂點 · D 程序材質"
+          : k <= 4
+            ? "C+A · 原創 Blender 母版及瀏覽器衍生"
+            : "A · 本機程序生成",
       license:
         "原創素材，詳見 https://lucypigr.github.io/Assest-maker-boss/credits.txt",
       tools:
-        "AssetForge 0.1.0 / Babylon.js " +
+        "AssetForge 0.2.0 / Babylon.js " +
         BABYLON.Engine.Version +
-        (k <= 4 ? " / Blender 4.3.2" : ""),
+        (k <= 4 || k === 9 ? " / Blender 4.3.2" : ""),
       params: p,
       seed: p.seed,
       ms: Math.round(performance.now() - begin),
@@ -986,9 +1032,32 @@ $("#cancel").onclick = () => {
 };
 $("form").oninput = () => {
   labels();
+  clearTimeout(draftTimer);
+  if (kind === 9 && $<HTMLInputElement>("#auto").checked)
+    draftTimer = window.setTimeout(draft, 650);
   if (!job) status.textContent = "待生成 · 下載仍為前次結果";
 };
+async function draft() {
+  if (kind !== 9 || job || pumping || document.hidden || !$("#panel").hidden)
+    return;
+  const p = currentParams();
+  if (!valid(p)) return;
+  const signal = start("即時試算");
+  try {
+    await provider.generate(p, signal, {});
+    signal.throwIfAborted();
+    title(9, titles[p.variant]);
+    views();
+    status.textContent = "試算未保存 · 按重新生成以保存及匯出";
+  } catch (e) {
+    status.textContent = signal.aborted ? "已停止試算" : errorText(e);
+  } finally {
+    finish();
+    void run();
+  }
+}
 $("form").onsubmit = (e) => {
+  clearTimeout(draftTimer);
   e.preventDefault();
   enqueue(currentParams(), destination()).catch(report);
 };
