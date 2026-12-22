@@ -1,0 +1,50 @@
+{
+  "asset_id": "R01-187-1-100-39",
+  "resolutions": {
+    "front.png": [
+      584,
+      426
+    ],
+    "side.png": [
+      584,
+      426
+    ],
+    "back.png": [
+      584,
+      426
+    ],
+    "preview.png": [
+      584,
+      426
+    ]
+  },
+  "type": "長劍",
+  "source": "C+A · 原創 Blender 母版及瀏覽器衍生",
+  "license": "原創素材，詳見 credits.txt",
+  "tools": "AssetForge 0.0.1 / Babylon.js 8.56.2 / Blender 4.3.2",
+  "params": {
+    "kind": 1,
+    "seed": 187,
+    "variant": 1,
+    "value": 100,
+    "tone": 39
+  },
+  "seed": 187,
+  "ms": 1542,
+  "preview": "preview.png",
+  "status": "待逐件驗收",
+  "pending": [
+    "目標遊戲匯入",
+    "iPhone 實機"
+  ],
+  "template": "thorn",
+  "materials": 6,
+  "triangles": 7672,
+  "bytes": {
+    "thorn.glb": 535964,
+    "front.png": 12728,
+    "side.png": 6323,
+    "back.png": 13392,
+    "preview.png": 12198
+  }
+}

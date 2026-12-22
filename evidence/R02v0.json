@@ -1,0 +1,50 @@
+{
+  "asset_id": "R02-187-0-100-39",
+  "resolutions": {
+    "front.png": [
+      584,
+      426
+    ],
+    "side.png": [
+      584,
+      426
+    ],
+    "back.png": [
+      584,
+      426
+    ],
+    "preview.png": [
+      584,
+      426
+    ]
+  },
+  "type": "建築",
+  "source": "C+A · 原創 Blender 母版及瀏覽器衍生",
+  "license": "原創素材，詳見 credits.txt",
+  "tools": "AssetForge 0.0.1 / Babylon.js 8.56.2 / Blender 4.3.2",
+  "params": {
+    "kind": 2,
+    "seed": 187,
+    "variant": 0,
+    "value": 100,
+    "tone": 39
+  },
+  "seed": 187,
+  "ms": 3674,
+  "preview": "preview.png",
+  "status": "待逐件驗收",
+  "pending": [
+    "目標遊戲匯入",
+    "iPhone 實機"
+  ],
+  "template": "chapel",
+  "materials": 7,
+  "triangles": 31516,
+  "bytes": {
+    "chapel.glb": 2647660,
+    "front.png": 66011,
+    "side.png": 27839,
+    "back.png": 42997,
+    "preview.png": 92041
+  }
+}

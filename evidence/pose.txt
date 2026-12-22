@@ -1,0 +1,7 @@
+Idle sole range 0.002 0.002 socket offset 7.450580596923828e-08 loop delta 0.0
+Walk sole range 0.002 0.002 socket offset 8.940696716308594e-08 loop delta 0.0
+Attack sole range 0.002 0.002 socket offset 1.3657139822709083e-07 loop delta 6.805693521398564e-33
+Blender 4.3.2
+Read blend: "/workspace/forge/public/sentinel.blend"
+
+Blender quit

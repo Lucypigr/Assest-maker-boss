@@ -1,0 +1,56 @@
+{
+  "asset_id": "R03-187-1-100-39",
+  "resolutions": {
+    "front.png": [
+      584,
+      426
+    ],
+    "side.png": [
+      584,
+      426
+    ],
+    "back.png": [
+      584,
+      426
+    ],
+    "preview.png": [
+      584,
+      426
+    ]
+  },
+  "type": "角色",
+  "source": "C+A · 原創 Blender 母版及瀏覽器衍生",
+  "license": "原創素材，詳見 credits.txt",
+  "tools": "AssetForge 0.0.1 / Babylon.js 8.56.2 / Blender 4.3.2",
+  "params": {
+    "kind": 3,
+    "seed": 187,
+    "variant": 1,
+    "value": 100,
+    "tone": 39
+  },
+  "seed": 187,
+  "ms": 2799,
+  "preview": "preview.png",
+  "status": "待逐件驗收",
+  "pending": [
+    "目標遊戲匯入",
+    "iPhone 實機"
+  ],
+  "template": "sentinel",
+  "bones": 17,
+  "clips": [
+    "Attack",
+    "Idle",
+    "Walk"
+  ],
+  "materials": 7,
+  "triangles": 19280,
+  "bytes": {
+    "sentinel.glb": 2158412,
+    "front.png": 33612,
+    "side.png": 25284,
+    "back.png": 33770,
+    "preview.png": 34118
+  }
+}

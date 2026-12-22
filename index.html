@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <link rel="icon" href="data:," />
+    <title>AssetForge Studio · 暮誓工坊</title>
+    <link rel="stylesheet" href="./src/style.css" />
+  </head>
+  <body>
+    <header>
+      <svg width="36" height="38" viewBox="0 0 40 40" fill="#bbadff">
+        <path d="M2 31 17 4h7l14 27H27L17 13 7 31zm11 0 6-11 6 11z" /></svg
+      ><strong>AssetForge <span>Studio</span></strong
+      ><small>M00</small><a href="./credits.txt">素材授權 ↗</a>
+    </header>
+    <main>
+      <div class="heading">
+        <div>
+          <label>COLLECTION　 /　 01</label>
+          <h1>暮誓聖堂</h1>
+        </div>
+        <span>暗黑奇幻　·　素材工作台</span>
+      </div>
+      <nav></nav>
+      <section>
+        <article>
+          <div class="bar"><b id="name"></b><label id="tag"></label></div>
+          <div id="view">
+            <canvas id="gl"></canvas><canvas id="flat" hidden></canvas>
+            <div id="busy" hidden>
+              <span id="progress"></span><button id="cancel">取消</button>
+            </div>
+          </div>
+          <div id="controls"></div>
+        </article>
+        <aside>
+          <div class="bar">
+            <b>生成設定</b><button id="reset">還原預設</button>
+          </div>
+          <form>
+            <label>樣式<select id="variant"></select></label
+            ><label
+              >種子值　Seed
+              <div class="row">
+                <input
+                  id="seed"
+                  type="number"
+                  inputmode="numeric"
+                  min="0"
+                  max="999999"
+                  required
+                /><button type="button" id="roll" aria-label="隨機種子">
+                  ⤨
+                </button>
+              </div></label
+            >
+            <label
+              ><span id="param"></span><output></output
+              ><input type="range" id="value" /></label
+            ><label id="finish"
+              >表面粗糙度<output></output
+              ><input type="range" id="tone" min="12" max="98"
+            /></label>
+            <button id="generate">✦　重新生成</button>
+          </form>
+          <div id="status" role="status"></div>
+          <div id="downloads"></div>
+          <details>
+            <summary>來源、授權與生成紀錄</summary>
+            <pre></pre>
+          </details>
+        </aside>
+      </section>
+      <footer>
+        ASSETFORGE　/　M00　<span>瀏覽器本機運算　·　無雲端生成費用</span>
+      </footer>
+    </main>
+    <script src="./babylon.js"></script>
+    <script src="./gltf.js"></script>
+    <script type="module" src="./src/main.ts"></script>
+  </body>
+</html>

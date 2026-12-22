@@ -1,0 +1,63 @@
+[
+  {
+    "out": "R01-vow.glb",
+    "errors": 0,
+    "warnings": 0,
+    "triangles": 7272,
+    "animations": 0,
+    "examples": [
+      "UNUSED_OBJECT"
+    ]
+  },
+  {
+    "out": "R01v1-thorn.glb",
+    "errors": 0,
+    "warnings": 0,
+    "triangles": 7672,
+    "animations": 0,
+    "examples": [
+      "UNUSED_OBJECT"
+    ]
+  },
+  {
+    "out": "R02-chapel.glb",
+    "errors": 0,
+    "warnings": 0,
+    "triangles": 37492,
+    "animations": 0,
+    "examples": [
+      "UNUSED_OBJECT"
+    ]
+  },
+  {
+    "out": "R02v0-chapel.glb",
+    "errors": 0,
+    "warnings": 0,
+    "triangles": 37492,
+    "animations": 0,
+    "examples": [
+      "UNUSED_OBJECT"
+    ]
+  },
+  {
+    "out": "R03-sentinel.glb",
+    "errors": 0,
+    "warnings": 0,
+    "triangles": 19280,
+    "animations": 3,
+    "examples": [
+      "UNUSED_OBJECT"
+    ]
+  },
+  {
+    "out": "R03v0-sentinel.glb",
+    "errors": 0,
+    "warnings": 0,
+    "triangles": 19280,
+    "animations": 3,
+    "examples": [
+      "UNUSED_OBJECT",
+      "NODE_EMPTY"
+    ]
+  }
+]

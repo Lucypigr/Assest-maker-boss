@@ -1,0 +1,14 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+/workspace/forge/.work/import/R01-vow.glb meshes=2
+/workspace/forge/.work/import/R01v1-thorn.glb meshes=2
+/workspace/forge/.work/import/R02-chapel.glb meshes=20
+/workspace/forge/.work/import/R02v0-chapel.glb meshes=18
+/workspace/forge/.work/import/R03-sentinel.glb meshes=2
+Idle 0.3
+Attack 0.3
+Walk 0.3
+/workspace/forge/.work/import/R03v0-sentinel.glb meshes=1
+Idle 0.3
+Attack 0.3
+Walk 0.3

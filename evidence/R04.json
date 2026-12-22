@@ -1,0 +1,87 @@
+{
+  "asset_id": "R04-187-1-100-39",
+  "resolutions": {
+    "sprite64.png": [
+      512,
+      768
+    ],
+    "sprite128.png": [
+      1024,
+      1536
+    ],
+    "sprite192.png": [
+      1536,
+      2304
+    ],
+    "preview.png": [
+      64,
+      64
+    ]
+  },
+  "type": "像素動畫",
+  "source": "C+A · 原創 Blender 母版及瀏覽器衍生",
+  "license": "原創素材，詳見 credits.txt",
+  "tools": "AssetForge 0.0.1 / Babylon.js 8.56.2 / Blender 4.3.2",
+  "params": {
+    "kind": 4,
+    "seed": 187,
+    "variant": 1,
+    "value": 100,
+    "tone": 39
+  },
+  "seed": 187,
+  "ms": 54560,
+  "preview": "preview.png",
+  "status": "待逐件驗收",
+  "pending": [
+    "目標遊戲匯入",
+    "iPhone 實機"
+  ],
+  "template": "sentinel",
+  "bones": 17,
+  "clips": [
+    "Attack",
+    "Idle",
+    "Walk"
+  ],
+  "materials": 7,
+  "triangles": 19280,
+  "frameSizes": [
+    64,
+    128,
+    192
+  ],
+  "columns": 8,
+  "row": "action * 4 + direction",
+  "directions": [
+    "front",
+    "left",
+    "back",
+    "right"
+  ],
+  "isoOffsetDegrees": 45,
+  "actions": [
+    "Idle",
+    "Walk",
+    "Attack"
+  ],
+  "frameMs": [
+    250,
+    125,
+    125
+  ],
+  "pivot": [
+    0.5,
+    0.817
+  ],
+  "isoPivot": [
+    0.5,
+    0.759
+  ],
+  "bytes": {
+    "sprite64.png": 69984,
+    "sprite128.png": 449739,
+    "sprite192.png": 902158,
+    "preview.png": 1341
+  }
+}

@@ -1,0 +1,7 @@
+node_modules/
+dist/
+*.blend1
+.work/
+*.log
+public/*.js
+tests/.godot/

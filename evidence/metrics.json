@@ -1,0 +1,58 @@
+[
+  {
+    "id": "R01",
+    "desktopWebKitMs": 1040,
+    "portraitWebKitMs": 2746,
+    "chromiumSampleJSHeapBytes": 42283460,
+    "desktopZipBytes": 546832
+  },
+  {
+    "id": "R02",
+    "desktopWebKitMs": 4457,
+    "portraitWebKitMs": 4874,
+    "chromiumSampleJSHeapBytes": 37679842,
+    "desktopZipBytes": 2880507
+  },
+  {
+    "id": "R03",
+    "desktopWebKitMs": 2799,
+    "portraitWebKitMs": 1801,
+    "chromiumSampleJSHeapBytes": 72182321,
+    "desktopZipBytes": 2286770
+  },
+  {
+    "id": "R04",
+    "desktopWebKitMs": 54560,
+    "portraitWebKitMs": 39992,
+    "chromiumSampleJSHeapBytes": 37103838,
+    "desktopZipBytes": 1425106
+  },
+  {
+    "id": "R05",
+    "desktopWebKitMs": 688,
+    "portraitWebKitMs": 142,
+    "chromiumSampleJSHeapBytes": 29175376,
+    "desktopZipBytes": 61210
+  },
+  {
+    "id": "R06",
+    "desktopWebKitMs": 4078,
+    "portraitWebKitMs": 2362,
+    "chromiumSampleJSHeapBytes": 38116298,
+    "desktopZipBytes": 1125115
+  },
+  {
+    "id": "R07",
+    "desktopWebKitMs": 1163,
+    "portraitWebKitMs": 1825,
+    "chromiumSampleJSHeapBytes": 35282390,
+    "desktopZipBytes": 1345040
+  },
+  {
+    "id": "R08",
+    "desktopWebKitMs": 460,
+    "portraitWebKitMs": 1466,
+    "chromiumSampleJSHeapBytes": 76419523,
+    "desktopZipBytes": 827979
+  }
+]

@@ -1,0 +1,114 @@
+{
+  "asset_id": "R08-187-0-96-39",
+  "resolutions": {
+    "icons128.png": [
+      384,
+      256
+    ],
+    "sword128.png": [
+      128,
+      128
+    ],
+    "armor128.png": [
+      128,
+      128
+    ],
+    "potion128.png": [
+      128,
+      128
+    ],
+    "flame128.png": [
+      128,
+      128
+    ],
+    "frost128.png": [
+      128,
+      128
+    ],
+    "storm128.png": [
+      128,
+      128
+    ],
+    "icons256.png": [
+      768,
+      512
+    ],
+    "sword256.png": [
+      256,
+      256
+    ],
+    "armor256.png": [
+      256,
+      256
+    ],
+    "potion256.png": [
+      256,
+      256
+    ],
+    "flame256.png": [
+      256,
+      256
+    ],
+    "frost256.png": [
+      256,
+      256
+    ],
+    "storm256.png": [
+      256,
+      256
+    ],
+    "preview.png": [
+      768,
+      512
+    ]
+  },
+  "type": "圖示",
+  "source": "A · 本機程序生成",
+  "license": "原創素材，詳見 credits.txt",
+  "tools": "AssetForge 0.0.1 / Babylon.js 8.56.2",
+  "params": {
+    "kind": 8,
+    "seed": 187,
+    "variant": 0,
+    "value": 96,
+    "tone": 39
+  },
+  "seed": 187,
+  "ms": 460,
+  "preview": "preview.png",
+  "status": "待逐件驗收",
+  "pending": [
+    "目標遊戲匯入",
+    "iPhone 實機"
+  ],
+  "columns": 3,
+  "order": [
+    "sword",
+    "armor",
+    "potion",
+    "flame",
+    "frost",
+    "storm"
+  ],
+  "cell": [
+    128,
+    256
+  ],
+  "bytes": {
+    "icons128.png": 84436,
+    "sword128.png": 16346,
+    "armor128.png": 17268,
+    "potion128.png": 14926,
+    "flame128.png": 11416,
+    "frost128.png": 13854,
+    "storm128.png": 14720,
+    "icons256.png": 211922,
+    "sword256.png": 46055,
+    "armor256.png": 43502,
+    "potion256.png": 40961,
+    "flame256.png": 25593,
+    "frost256.png": 37622,
+    "storm256.png": 34022,
+    "preview.png": 211922
+  }
+}

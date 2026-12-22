@@ -1,0 +1,33 @@
+{
+  "name": "forge",
+  "version": "0.0.1",
+  "description": "",
+  "scripts": {
+    "test": "node tests/check.mjs",
+    "build": "node vendor.mjs && tsc && vite build --base=./",
+    "dev": "node vendor.mjs && vite"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Lucypigr/Assest-maker-boss.git"
+  },
+  "keywords": [],
+  "author": "",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/Lucypigr/Assest-maker-boss/issues"
+  },
+  "homepage": "https://github.com/Lucypigr/Assest-maker-boss#readme",
+  "dependencies": {
+    "babylonjs": "8.56.2",
+    "babylonjs-loaders": "8.56.2",
+    "fflate": "0.8.4",
+    "playwright": "1.56.1",
+    "prettier": "3.10.3",
+    "typescript": "5.9.3",
+    "vite": "7.3.8"
+  },
+  "devDependencies": {
+    "gltf-validator": "2.0.0-dev.3.10"
+  }
+}

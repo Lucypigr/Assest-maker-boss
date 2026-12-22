@@ -1,0 +1,5 @@
+config_version=5
+[application]
+config/name="Forge M00 GLB check"
+[rendering]
+renderer/rendering_method="gl_compatibility"
